@@ -31,7 +31,7 @@
 
 ![by node](figures/risk_by_node.png)
 
-## How the HAZOP was done
+##  point of reference for  HAZOP for this project
 IEC 61882 / IS 15656 guide-word method; worksheet columns follow the Egbin and BPCL-Piyala reports (node, guide word, parameter, deviation, cause, consequence, safeguard, recommendation) with added risk ranking, residual risk, action ID and hazard category.
 See `docs/03_hazop_methodology.md`. Workbook sheets: `README · Design_Basis · Nodes · HAZOP_Worksheet · Risk_Matrix · Summary · Action_Register · LOPA · SIF_List · Equipment · Consequence`.
 
@@ -40,13 +40,13 @@ See `docs/03_hazop_methodology.md`. Workbook sheets: `README · Design_Basis · 
 * The handbook contained internal inconsistencies (ultrasound power, resin column size, column temperature, dryer size, yield). I corrected them with stated assumptions A-01…A-14 — see `docs/02_design_basis_and_assumptions.md` and `docs/07_limitations_and_handbook_discrepancies.md`.
 * LOPA frequencies are generic screening values. ALOHA results are **not** included yet; the Python screening model is a cross-check, not a substitute.
 
-## Reproduce
+## run 
 ```bash
 pip install -r requirements.txt
 bash scripts/build_all.sh        # drawings, consequence model, figures, workbook
 ```
 
-## Skills demonstrated
+## Skills utilized in this study  
 HAZOP (guide-word, node selection, safeguards), P&ID/PFD development, LOPA/SIL allocation, consequence modelling (pool/flash fire, explosion), hazardous-area classification concepts, scale-up reasoning, Excel (live formulas, conditional formatting, charts), Python (numpy, scipy, matplotlib, openpyxl).
 
 ## References
