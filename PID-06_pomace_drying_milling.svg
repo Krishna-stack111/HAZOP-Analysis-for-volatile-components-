@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><rect width="100%" height="100%" fill="#ffffff"/><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b2a3a"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb2"/></marker></defs><text x="800.0" y="38" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b2a3a">P&amp;ID-06 — POMACE RECEIPT, DRYING AND MILLING</text>
+<text x="800.0" y="58.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#555">Node N1: 100 kg/day wet pomace -> &lt;= 8 % moisture at &lt;= 55 C -> 0.5–1 mm powder under nitrogen blanket</text>
+<rect x="40" y="80" width="1520" height="790" rx="8" fill="#8e6b2f" stroke="#8e6b2f" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="40" y="80" width="1520" height="790" rx="8" fill="none" stroke="#8e6b2f" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="48" y="94.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#8e6b2f">NODE N1 — Solids handling (combustible dust, Zone 22 inside mill / cyclone / baghouse)</text>
+<rect x="70" y="250" width="120" height="90" rx="4" fill="#f5f1e6" stroke="#1b2a3a" stroke-width="2"/>
+<text x="130.0" y="293.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b2a3a">H-101</text>
+<text x="130.0" y="307.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">Receiving hopper</text>
+<text x="130.0" y="318.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">500 kg</text>
+<polyline points="30,200 130,200 130,250" fill="none" stroke="#6b4e16" stroke-width="2.8" marker-end="url(#arr)"/>
+<text x="110" y="192" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#6b4e16">S01 wet pomace (sampling: SOP-01/02)</text>
+<polyline points="190,295 260,295" fill="none" stroke="#6b4e16" stroke-width="2.8" marker-end="url(#arr)"/>
+<rect x="260" y="270" width="110" height="50" rx="4" fill="#f5f1e6" stroke="#1b2a3a" stroke-width="2"/>
+<text x="315.0" y="293.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b2a3a">C-101</text>
+<text x="315.0" y="307.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">Screw / belt</text>
+<text x="315.0" y="318.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">conveyor</text>
+<circle cx="300" cy="360" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<text x="300" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">MS</text>
+<text x="300" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">101</text>
+<text x="325" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#555">magnet + stone trap</text>
+<polyline points="370,295 440,295" fill="none" stroke="#6b4e16" stroke-width="2.8" marker-end="url(#arr)"/>
+<rect x="440" y="220" width="300" height="150" rx="4" fill="#f9efe0" stroke="#1b2a3a" stroke-width="2"/>
+<text x="590.0" y="293.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b2a3a">D-101</text>
+<text x="590.0" y="307.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">Belt dryer  55 C · 60–90 min</text>
+<polyline points="480,410 480,380" fill="none" stroke="#c0392b" stroke-width="2.0" stroke-dasharray="8 3" marker-end="url(#arr)"/>
+<polyline points="480,410 330,410" fill="none" stroke="#c0392b" stroke-width="2.0" stroke-dasharray="8 3"/>
+<rect x="250" y="395" width="80" height="30" rx="15.0" fill="#f3f9f3" stroke="#1b2a3a" stroke-width="2"/>
+<path d="M260,416.0 L274.0,404.0 L290.0,416.0 L306.0,404.0 L320,416.0" fill="none" stroke="#1b2a3a" stroke-width="1.5"/>
+<text x="290.0" y="438.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#1b2a3a">E-100</text>
+<text x="290.0" y="450" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1b2a3a">air heater (steam)</text>
+<g transform="rotate(0 400 410)"><path d="M391,402.8 L409,417.2 L409,402.8 L391,417.2 Z" fill="#ffe9b0" stroke="#1b2a3a" stroke-width="1.8"/></g>
+<path d="M393.7,387.9 Q400,375.9 406.3,387.9 Z" fill="#fff" stroke="#1b2a3a" stroke-width="1.5"/>
+<line x1="400" y1="401.9" x2="400" y2="387.9" stroke="#1b2a3a" stroke-width="1.5"/>
+<text x="400" y="431.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#1b2a3a">TV-100</text>
+<text x="400" y="441.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#1b2a3a">(FC)</text>
+<polyline points="300,440 300,480" fill="none" stroke="#c0392b" stroke-width="2.0" stroke-dasharray="8 3"/>
+<text x="320" y="478" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#c0392b">LP steam</text>
+<circle cx="600" cy="410" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<line x1="585" y1="410" x2="615" y2="410" stroke="#1b2a3a" stroke-width="1.2"/>
+<text x="600" y="408.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">TT</text>
+<text x="600" y="420.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">100</text>
+<circle cx="650" cy="410" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<line x1="635" y1="410" x2="665" y2="410" stroke="#1b2a3a" stroke-width="1.2"/>
+<text x="650" y="408.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">TIC</text>
+<text x="650" y="420.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">100</text>
+<circle cx="700" cy="410" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<line x1="685" y1="410" x2="715" y2="410" stroke="#1b2a3a" stroke-width="1.2"/>
+<rect x="682" y="392" width="36" height="36" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+<text x="700" y="408.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">TSHH</text>
+<text x="700" y="420.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">103</text>
+<text x="580" y="440.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c0392b">air 55 C; trip 65 C (limit 70 C)</text>
+<polyline points="600,395 600,370" fill="none" stroke="#1f6fb2" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="780" cy="300" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<line x1="765" y1="300" x2="795" y2="300" stroke="#1b2a3a" stroke-width="1.2"/>
+<rect x="762" y="282" width="36" height="36" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+<text x="780" y="298.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">FSL</text>
+<text x="780" y="310.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">101</text>
+<text x="800" y="298.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c0392b">air flow low</text>
+<polyline points="740,295 765,300" fill="none" stroke="#1f6fb2" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="780" cy="250" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<line x1="765" y1="250" x2="795" y2="250" stroke="#1b2a3a" stroke-width="1.2"/>
+<rect x="762" y="232" width="36" height="36" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+<text x="780" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">TSH</text>
+<text x="780" y="260.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">104</text>
+<text x="800" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c0392b">bed CO / temp (self-heating)</text>
+<polyline points="600,220 600,150 900,150" fill="none" stroke="#7f8c8d" stroke-width="1.8" stroke-dasharray="6 3" marker-end="url(#arr)"/>
+<text x="760" y="142" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#7f8c8d">S02 exhaust (humid air) -> stack</text>
+<polyline points="740,345 850,345 850,480" fill="none" stroke="#6b4e16" stroke-width="2.8" marker-end="url(#arr)"/>
+<text x="830" y="337" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#6b4e16">S03 dried (&lt;=8 %)</text>
+<circle cx="900" cy="410" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<line x1="885" y1="410" x2="915" y2="410" stroke="#1b2a3a" stroke-width="1.2"/>
+<text x="900" y="408.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">AT</text>
+<text x="900" y="420.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">102</text>
+<text x="900" y="430.2" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">moisture</text>
+<text x="925" y="408.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#555">at-line moisture check</text>
+<rect x="800" y="480" width="120" height="60" rx="4" fill="#f5f1e6" stroke="#1b2a3a" stroke-width="2"/>
+<text x="860.0" y="508.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b2a3a">RV-102</text>
+<text x="860.0" y="522.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">rotary valve</text>
+<text x="860.0" y="533.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">(airlock)</text>
+<polyline points="860,540 860,600" fill="none" stroke="#6b4e16" stroke-width="2.8" marker-end="url(#arr)"/>
+<rect x="790" y="600" width="140" height="90" rx="4" fill="#f9efe0" stroke="#1b2a3a" stroke-width="2"/>
+<text x="860.0" y="643.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b2a3a">M-101</text>
+<text x="860.0" y="657.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">Hammer mill</text>
+<text x="860.0" y="668.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">1 mm screen, Ex motor</text>
+<polyline points="930,645 1030,645" fill="none" stroke="#6b4e16" stroke-width="2.8" marker-end="url(#arr)"/>
+<rect x="1030" y="590" width="120" height="110" rx="4" fill="#f5f1e6" stroke="#1b2a3a" stroke-width="2"/>
+<text x="1090.0" y="643.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b2a3a">CY-101</text>
+<text x="1090.0" y="657.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">Cyclone</text>
+<polyline points="1150,620 1250,620" fill="none" stroke="#6b4e16" stroke-width="2.8" marker-end="url(#arr)"/>
+<rect x="1250" y="580" width="150" height="80" rx="4" fill="#f5f1e6" stroke="#1b2a3a" stroke-width="2"/>
+<text x="1325.0" y="618.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b2a3a">BH-101</text>
+<text x="1325.0" y="632.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">Baghouse</text>
+<text x="1325.0" y="643.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">(conductive media)</text>
+<polyline points="1090,700 1090,760" fill="none" stroke="#6b4e16" stroke-width="2.8" marker-end="url(#arr)"/>
+<rect x="1030" y="760" width="120" height="60" rx="4" fill="#f5f1e6" stroke="#1b2a3a" stroke-width="2"/>
+<text x="1090.0" y="788.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b2a3a">RV-103</text>
+<text x="1090.0" y="802.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">rotary valve -></text>
+<text x="1090.0" y="813.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">N2 drum</text>
+<polyline points="1150,790 1250,790" fill="none" stroke="#6b4e16" stroke-width="2.8" marker-end="url(#arr)"/>
+<text x="1330" y="782" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#6b4e16">S04 ground pomace -> R-101 (N2 blanket, amber)</text>
+<path d="M1032,590 L1048,590 L1040,576 Z" fill="#fff" stroke="#1b2a3a" stroke-width="1.8"/>
+<path d="M1040,576 L1032,562 L1048,562 Z" fill="#fff" stroke="#1b2a3a" stroke-width="1.8"/>
+<text x="1054" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#1b2a3a">EV-101</text>
+<text x="1054" y="590.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#1b2a3a">explosion vent</text>
+<path d="M1312,580 L1328,580 L1320,566 Z" fill="#fff" stroke="#1b2a3a" stroke-width="1.8"/>
+<path d="M1320,566 L1312,552 L1328,552 Z" fill="#fff" stroke="#1b2a3a" stroke-width="1.8"/>
+<text x="1334" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#1b2a3a">EV-102</text>
+<text x="1334" y="580.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#1b2a3a">explosion vent</text>
+<path d="M852,600 L868,600 L860,586 Z" fill="#fff" stroke="#1b2a3a" stroke-width="1.8"/>
+<path d="M860,586 L852,572 L868,572 Z" fill="#fff" stroke="#1b2a3a" stroke-width="1.8"/>
+<text x="874" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#1b2a3a">EV-103</text>
+<text x="874" y="600.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#1b2a3a">explosion vent</text>
+<circle cx="1450" cy="620" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<line x1="1435" y1="620" x2="1465" y2="620" stroke="#1b2a3a" stroke-width="1.2"/>
+<text x="1450" y="618.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">PDT</text>
+<text x="1450" y="630.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">105</text>
+<polyline points="1435,620 1400,620" fill="none" stroke="#1f6fb2" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polyline points="1400,640 1480,640 1480,700" fill="none" stroke="#7f8c8d" stroke-width="1.8" stroke-dasharray="6 3" marker-end="url(#arr)"/>
+<rect x="1430" y="700" width="90" height="50" rx="4" fill="#f5f1e6" stroke="#1b2a3a" stroke-width="2"/>
+<text x="1475.0" y="723.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b2a3a">ID-102</text>
+<text x="1475.0" y="737.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#1b2a3a">Fan (Ex) -> outdoors</text>
+<polyline points="60,740 860,740 860,690" fill="none" stroke="#2e8b57" stroke-width="2.0" stroke-dasharray="10 3 2 3" marker-end="url(#arr)"/>
+<text x="400" y="732" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#2e8b57">N2 blanket (mill, cyclone, baghouse, drum)</text>
+<g transform="rotate(0 200 740)"><path d="M191,732.8 L209,747.2 L209,732.8 L191,747.2 Z" fill="#ffe9b0" stroke="#1b2a3a" stroke-width="1.8"/></g>
+<path d="M193.7,717.9 Q200,705.9 206.3,717.9 Z" fill="#fff" stroke="#1b2a3a" stroke-width="1.5"/>
+<line x1="200" y1="731.9" x2="200" y2="717.9" stroke="#1b2a3a" stroke-width="1.5"/>
+<text x="200" y="761.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#1b2a3a">XV-301</text>
+<text x="200" y="771.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#1b2a3a">(FO)</text>
+<circle cx="960" cy="740" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<line x1="945" y1="740" x2="975" y2="740" stroke="#1b2a3a" stroke-width="1.2"/>
+<rect x="942" y="722" width="36" height="36" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+<text x="960" y="738.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">AT</text>
+<text x="960" y="750.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">301</text>
+<text x="960" y="760.2" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">O2</text>
+<text x="985" y="738.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c0392b">O2 > 8 % -> stop M-101</text>
+<circle cx="1020" cy="560" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<line x1="1005" y1="560" x2="1035" y2="560" stroke="#1b2a3a" stroke-width="1.2"/>
+<rect x="1002" y="542" width="36" height="36" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+<text x="1020" y="558.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">AT</text>
+<text x="1020" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">302</text>
+<text x="1020" y="580.2" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">O2</text>
+<circle cx="700" cy="650" r="15" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>
+<line x1="685" y1="650" x2="715" y2="650" stroke="#1b2a3a" stroke-width="1.2"/>
+<rect x="682" y="632" width="36" height="36" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+<text x="700" y="648.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#1b2a3a">VSH</text>
+<text x="700" y="660.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#1b2a3a">106</text>
+<polyline points="715,650 790,650" fill="none" stroke="#1f6fb2" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="570" y="665.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c0392b">mill vibration / motor amps trip</text>
+<rect x="40" y="795" width="560" height="68" rx="0" fill="#fff8f6" stroke="#c0392b" stroke-width="1.3" opacity="1"/>
+<text x="48" y="809" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#c0392b">SAFETY INTERLOCKS (cause -> effect)</text>
+<text x="48" y="825" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">SIF-15  TSHH-103 (65 C) / FSL-101 (air flow)  ->  close TV-100 steam, keep fan running (avoid scorching + isomerisation > 70 C)</text>
+<text x="48" y="839" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">SIF-16  AT-301/302 O2 > 8 %  or  N2 flow low  ->  stop M-101 + RV-102/103 (mill only runs inerted); EV vents on mill/cyclone/baghouse</text>
+<text x="48" y="853" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">Dust: Kst/MIE test on pomace powder; ground &amp; bond all metal; no plastic hoses; hot-work permit; housekeeping SOP.</text>
+<rect x="10" y="10" width="1580" height="980" rx="0" fill="none" stroke="#1b2a3a" stroke-width="2.5" opacity="1"/>
+<rect x="1080" y="882" width="505" height="104" rx="0" fill="#fff" stroke="#1b2a3a" stroke-width="1.8" opacity="1"/>
+<line x1="1080" y1="916" x2="1585" y2="916" stroke="#1b2a3a"/>
+<line x1="1430" y1="916" x2="1430" y2="986" stroke="#1b2a3a"/>
+<text x="1088" y="904.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#1b2a3a">RESVERATROL FROM GRAPE POMACE — 100 kg/day PILOT PLANT</text>
+<text x="1088" y="936" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1b2a3a">P&amp;ID-06  Pomace Receipt, Drying &amp; Milling</text>
+<text x="1088" y="952" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">HAZOP Node N1 (H-101, C-101, D-101, M-101, CY-101, BH-101)</text>
+<text x="1088" y="970" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="bold" fill="#c0392b">Conceptual design for HAZOP — not for construction</text>
+<text x="1438" y="936" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1b2a3a">Dwg: RV-PID-006</text>
+<text x="1438" y="954" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1b2a3a">Rev: A  (for HAZOP)</text>
+<text x="1438" y="972" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1b2a3a">Author: K. S. Malode</text>
+<rect x="25" y="888" width="560" height="96" rx="0" fill="#fbfbfb" stroke="#1b2a3a" stroke-width="1.2" opacity="1"/>
+<text x="33" y="903" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#1b2a3a">LEGEND</text>
+<polyline points="35,920 75,920" fill="none" stroke="#1b2a3a" stroke-width="2.4"/>
+<text x="81" y="923" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">Process (aqueous / slurry)</text>
+<polyline points="310,920 350,920" fill="none" stroke="#b5451b" stroke-width="2.4"/>
+<text x="356" y="923" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">Ethanol / ethanol–water (flammable)</text>
+<polyline points="35,935 75,935" fill="none" stroke="#c0392b" stroke-width="2.0" stroke-dasharray="8 3"/>
+<text x="81" y="938" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">Steam / hot water</text>
+<polyline points="310,935 350,935" fill="none" stroke="#1f6fb2" stroke-width="2.0"/>
+<text x="356" y="938" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">Cooling / chilled water</text>
+<polyline points="35,950 75,950" fill="none" stroke="#2e8b57" stroke-width="2.0" stroke-dasharray="10 3 2 3"/>
+<text x="81" y="953" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">Nitrogen</text>
+<polyline points="310,950 350,950" fill="none" stroke="#7f8c8d" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="356" y="953" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">Vent / relief</text>
+<polyline points="35,965 75,965" fill="none" stroke="#1f6fb2" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="81" y="968" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">Instrument signal</text>
+<polyline points="310,965 350,965" fill="none" stroke="#6b4e16" stroke-width="2.8"/>
+<text x="356" y="968" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1b2a3a">Solids / powder</text>
+<rect x="600" y="888" width="468" height="96" rx="0" fill="#fffdf4" stroke="#1b2a3a" stroke-width="1.2" opacity="1"/>
+<text x="608" y="903" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#1b2a3a">NOTES</text>
+<text x="608" y="918.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#1b2a3a">Handbook: dry &lt;= 55-60 C (never > 70 C); mill under N2; amber storage.</text>
+<text x="608" y="929.5" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#1b2a3a">Aged pomace may carry mould/mycotoxins and spores: enclosed conveying, LEV, P3 respirators.</text>
+<text x="608" y="941.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#1b2a3a">Moisture check (SOP-02) before milling: wet feed clogs the screen and mould grows in storage.</text>
+<text x="608" y="952.5" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#1b2a3a">Metal/stone removal upstream of mill = primary ignition-source control (sparks).</text>
+<text x="608" y="964.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#1b2a3a">Explosion vents must discharge to a safe, non-occupied outdoor location.</text></svg>
