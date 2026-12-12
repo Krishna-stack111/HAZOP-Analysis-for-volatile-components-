@@ -191,45 +191,13 @@ Line colours: process (white), ethanol/flammable (orange), steam (red dashed), c
 
 | Sheet | Nodes | Drawing |
 |---|---|---|
-| P&ID-06 | N1 pomace drying and milling |
-
-[PNG](diagrams/pid/PID-06_pomace_drying_milling.png) ·
-
-
-
-[SVG](diagrams/pid/PID-06_pomace_drying_milling.svg) |
-
-| P&ID-01 | N2 enzyme reactor · N3 ethanol storage/transfer | 
-
-[PNG](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.png) ·
-
-[SVG](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.svg) |
-
-| P&ID-02 | N4 ultrasonic loop · N5 separation |
-
-[PNG](diagrams/pid/PID-02_ultrasonic_loop_separation.png) · [SVG](diagrams/pid/PID-02_ultrasonic_loop_separation.svg) |
-
-| P&ID-03 | N6 evaporation · N7 ethanol recovery | 
-
-[PNG](diagrams/pid/PID-03_evaporation_ethanol_recovery.png) ·
-
-[SVG](diagrams/pid/PID-03_evaporation_ethanol_recovery.svg) |
-
-| P&ID-04 | N8 resin purification · N9 thin-film |
-
-[PNG](diagrams/pid/PID-04_resin_purification_TFE.png) · 
-
-[SVG](diagrams/pid/PID-04_resin_purification_TFE.svg) |
-| P&ID-05 | N10 spray dryer | 
-
-[PNG](diagrams/pid/PID-05_spray_dryer.png) ·
-
-[SVG](diagrams/pid/PID-05_spray_dryer.svg) |
-| P&ID-07 | N11 utilities and ESD | 
-
-[PNG](diagrams/pid/PID-07_utilities_ESD.png) ·
-
-[SVG](diagrams/pid/PID-07_utilities_ESD.svg) |
+| P&ID-06 | N1 pomace drying and milling |[PNG](diagrams/pid/PID-06_pomace_drying_milling.png) ·[SVG](diagrams/pid/PID-06_pomace_drying_milling.svg) |
+| P&ID-01 | N2 enzyme reactor · N3 ethanol storage/transfer | [PNG](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.png) ·[SVG](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.svg) |
+| P&ID-02 | N4 ultrasonic loop · N5 separation |[PNG](diagrams/pid/PID-02_ultrasonic_loop_separation.png) · [SVG](diagrams/pid/PID-02_ultrasonic_loop_separation.svg) |
+| P&ID-03 | N6 evaporation · N7 ethanol recovery | [PNG](diagrams/pid/PID-03_evaporation_ethanol_recovery.png) ·[SVG](diagrams/pid/PID-03_evaporation_ethanol_recovery.svg) |
+| P&ID-04 | N8 resin purification · N9 thin-film |[PNG](diagrams/pid/PID-04_resin_purification_TFE.png) · [SVG](diagrams/pid/PID-04_resin_purification_TFE.svg) |
+| P&ID-05 | N10 spray dryer | [PNG](diagrams/pid/PID-05_spray_dryer.png) ·[SVG](diagrams/pid/PID-05_spray_dryer.svg) |
+| P&ID-07 | N11 utilities and ESD | [PNG](diagrams/pid/PID-07_utilities_ESD.png) ·[SVG](diagrams/pid/PID-07_utilities_ESD.svg) |
 
 ### P&ID-02 — the ultrasonic loop (the most safety-critical sheet)
 
