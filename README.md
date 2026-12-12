@@ -9,7 +9,7 @@
 
 *Krishna S. Malode · B.Tech Chemical Engineering, K. K. Wagh Institute of Engineering Education & Research, Nashik*
 
-![Overall PFD](diagrams/pfd/PFD-001_overall_process_flow.png)
+![Overall PFD](diagrams/pfd/PFD-001_redrawn.png)
 
 </div>
 
