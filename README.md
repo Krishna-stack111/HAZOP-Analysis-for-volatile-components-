@@ -330,8 +330,8 @@ Six scenarios need SIL-1-class protection (L-01, L-02, L-03, L-04, L-07, L-08); 
 
 Six ethanol release scenarios plus a vessel-headspace deflagration were screened with an independent Python model (pool fire: Babrauskas burning rate + solid-flame view factor; flash fire: Mackay–Matsugu evaporation + Gaussian dispersion; explosion: TNT-equivalent/Sadovsky).
 
-![Thermal distances](figures/thermal_hazard_distances.png)
-![Radiation vs distance](figures/pool_fire_radiation_vs_distance.png)
+![Thermal distances](figure/thermal_hazard_distances.png)
+![Radiation vs distance](figure/pool_fire_radiation_vs_distance.png)
 
 | Scenario | Pool fire | 5 kW/m² from pool edge |
 |---|---|---|
