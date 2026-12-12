@@ -1,7 +1,0 @@
-id,scenario,material,T_C,release_kg,pool_area_m2,pool_dia_m,burn_flux_kg_m2s,flame_height_m,heat_release_MW,burn_time_s,r_37_5kWm2_m,r_10kWm2_m,r_5kWm2_m,r_2kWm2_m,evap_rate_kg_s,vapour_pressure_kPa,flash_LFL_m,flash_60pctLFL_m,flash_10pctLFL_m,ALOHA_results (to be filled by running ALOHA)
-SC-01,"T-102 bottom-nozzle leak (25 mm, 10 min)",Ethanol 95 %,30,789.5,18,4.79,0.0141,4.1,6.78,600,0.0,1.2,2.8,5.7,0.0263,9.79,0.0,0.0,0.0,
-SC-02,T-103 catastrophic failure (1.145 m3),Ethanol 70 %,40,1007.6,25,5.64,0.0097,3.7,6.52,2687,0.0,0.9,2.5,5.2,0.0398,11.2,0.0,0.0,0.0,
-SC-03,"Unloading hose rupture (P-102 6 m3/h, 120 s)",Ethanol 95 %,30,162.0,18,4.79,0.0141,4.1,6.78,120,0.0,1.2,2.8,5.7,0.0263,9.79,0.0,0.0,0.0,
-SC-04,"P-103 seal/flange leak (6 mm, 4 bar, 5 min)",Ethanol 70 %,45,137.3,25,5.64,0.0097,3.7,6.52,300,0.0,0.9,2.5,5.2,0.0505,14.45,0.0,0.0,0.0,
-SC-05,C-101 reboiler/receiver release (400 L hot EtOH),"Ethanol 95 %, 78 C",78,300.0,10,3.57,0.0141,3.4,3.77,2000,0.0,0.8,2.1,4.3,0.1253,94.04,0.0,0.0,11.1,
-SC-06,"Resin eluent line leak (8 mm, 5 bar, 5 min)",Ethanol 80 %,30,268.2,12,3.91,0.0114,3.2,3.67,300,0.0,0.7,2.0,4.1,0.0137,7.48,0.0,0.0,0.0,
