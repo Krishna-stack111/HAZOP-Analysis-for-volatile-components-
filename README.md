@@ -282,7 +282,7 @@ A flat copy is in [`hazop/hazop_worksheet.csv`](hazop/hazop_worksheet.csv).
 
 ## 7. Risk matrix and results
 
-![Risk matrices](figures/risk_matrix_before_after.png)
+![Risk matrices](figure/risk_matrix_before_after.png)
 
 The same matrices as live `COUNTIFS` on the workbook's `Risk_Matrix` sheet:
 
@@ -290,11 +290,10 @@ The same matrices as live `COUNTIFS` on the workbook's `Risk_Matrix` sheet:
 
 **Reading it.** Initially 14 scenarios are Very High — all of the form *severity 4–5 (fire, explosion) with likelihood 3*. After the recommendations nothing remains Very High; three **High** residuals remain, all ethanol leaks (H-3.5 hose/flange at unloading, H-4.6 pump seal, H-7.8 hot-ethanol leak at the column) where detection and deluge reduce — but do not remove — the risk. The honest next step for those is inherently-safer design: welded construction, less inventory, pumps outside the bund.
 
-![By node](figures/risk_by_node.png)
-
+![By node](figure/risk_by_node.png)
 ![Summary sheet](docs/images/excel/excel_06_Summary.png)
 
-![Hazard categories](figures/hazard_categories.png)
+![Hazard categories](figure/hazard_categories.png)
 
 ![Top risks](figures/top_risks.png)
 
