@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this study, please cite it."
+title: "HAZOP and process-safety study of a 100 kg/day resveratrol-from-grape-pomace pilot plant"
+type: software
+authors:
+  - family-names: Malode
+    given-names: Krishna S.
+license: MIT
+repository-code: "https://github.com/Krishna-stack111/resveratrol-hazop-pilot-plant"
+keywords: [HAZOP, process safety, LOPA, resveratrol, grape pomace]

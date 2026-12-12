@@ -1,0 +1,5 @@
+*.svg linguist-generated=true
+docs/images/** linguist-generated=true
+*.png binary
+*.xlsx binary
+*.pdf binary
