@@ -1,0 +1,283 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><rect width="100%" height="100%" fill="#06306b"/><defs><pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0 L0 0 0 20" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="0.6"/></pattern><pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0 L0 0 0 100" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="0.9"/></pattern></defs><rect width="100%" height="100%" fill="url(#g1)"/><rect width="100%" height="100%" fill="url(#g2)"/><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5ec8ff"/></marker></defs><text x="800.0" y="38" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#ffffff">P&amp;ID-01 — BUFFER PREPARATION, ENZYMATIC REACTOR, ETHANOL STORAGE &amp; TRANSFER</text>
+<text x="800.0" y="58.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#c3d8f5">Nodes N2 (enzymatic hydrolysis) and N3 (ethanol receipt, storage, transfer to extraction tank T-103)</text>
+<rect x="40" y="80" width="600" height="790" rx="8" fill="#6fe3a0" stroke="#6fe3a0" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="40" y="80" width="600" height="790" rx="8" fill="none" stroke="#6fe3a0" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="48" y="94.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#6fe3a0">NODE N2 — Buffer + enzymatic hydrolysis (aqueous, steam-heated)</text>
+<rect x="660" y="80" width="900" height="790" rx="8" fill="#ffb066" stroke="#ffb066" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="660" y="80" width="900" height="790" rx="8" fill="none" stroke="#ffb066" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="668" y="94.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#ffb066">NODE N3 — Ethanol storage &amp; transfer (BUNDED, ATEX Zone 1/2)</text>
+<path d="M80,264 Q80,250 135.0,250 Q190,250 190,264 L190,396 Q190,410 135.0,410 Q80,410 80,396 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<line x1="135.0" y1="234" x2="135.0" y2="388" stroke="#ffffff" stroke-width="2"/>
+<line x1="119.0" y1="388" x2="151.0" y2="388" stroke="#ffffff" stroke-width="3"/>
+<circle cx="135.0" cy="226" r="8" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="135.0" y="229" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="bold" fill="#ffffff">M</text>
+<text x="135.0" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-101</text>
+<text x="135.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Buffer prep</text>
+<text x="135.0" y="353.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">0.5 m3</text>
+<polyline points="60,150 60,232 80,262" fill="none" stroke="#5ec8ff" stroke-width="2.0" marker-end="url(#arr)"/>
+<text x="60" y="142" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#5ec8ff">DM water</text>
+<g transform="rotate(0 60 190)"><path d="M51,182.8 L69,197.2 L69,182.8 L51,197.2 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/></g>
+<text x="60" y="211.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">HV-101</text>
+<circle cx="60" cy="330" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="45" y1="330" x2="75" y2="330" stroke="#ffffff" stroke-width="1.2"/>
+<text x="60" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">LT</text>
+<text x="60" y="340.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">101</text>
+<polyline points="75,330 80,330" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="215" cy="300" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="200" y1="300" x2="230" y2="300" stroke="#ffffff" stroke-width="1.2"/>
+<text x="215" y="298.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">AT</text>
+<text x="215" y="310.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">101</text>
+<text x="215" y="320.2" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">pH</text>
+<polyline points="200,300 190,300" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="60" y="128.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">Salts + acid/base via manual charge</text>
+<circle cx="215" cy="470" r="17" fill="#0b4f9e" stroke="#ffffff" stroke-width="2"/>
+<path d="M205.65,455.55 L231.15,470 L205.65,484.45" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="215" y="500.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">P-101</text>
+<polyline points="135,410 135,470 198,470" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="232,470 260,470 260,270 360,270" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<g transform="rotate(0 150 470)"><path d="M141,462.8 L159,477.2 L159,462.8 L141,477.2 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/></g>
+<g transform="rotate(0 290 470)"><path d="M281,461 L299,470 L281,479 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/><line x1="299" y1="461" x2="299" y2="479" stroke="#ffffff" stroke-width="2"/></g>
+<text x="290" y="491.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">NRV-101</text>
+<path d="M360,244 Q360,230 435.0,230 Q510,230 510,244 L510,446 Q510,460 435.0,460 Q360,460 360,446 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<path d="M354,310.5 L354,442 Q354,463 435.0,463 Q516,463 516,442 L516,310.5" fill="none" stroke="#ff8f84" stroke-width="1.6"/>
+<line x1="435.0" y1="214" x2="435.0" y2="438" stroke="#ffffff" stroke-width="2"/>
+<line x1="419.0" y1="438" x2="451.0" y2="438" stroke="#ffffff" stroke-width="3"/>
+<circle cx="435.0" cy="206" r="8" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="435.0" y="209" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="bold" fill="#ffffff">M</text>
+<text x="435.0" y="343.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">R-101</text>
+<text x="435.0" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Enzyme reactor</text>
+<text x="435.0" y="368.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">0.5 m3 · 48 C</text>
+<polyline points="435,150 435,205" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<text x="435" y="142" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff">S06 enzyme dust-tight dosing (LEV)</text>
+<circle cx="318" cy="380" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="318" y="383.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">TT</text>
+<text x="318" y="406.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">101</text>
+<polyline points="333,380 360,380" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="300" cy="330" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="285" y1="330" x2="315" y2="330" stroke="#ffffff" stroke-width="1.2"/>
+<text x="300" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">TIC</text>
+<text x="300" y="340.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">101</text>
+<polyline points="318,366 310,345" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polyline points="300,315 300,190 545,190 545,205" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arrs)"/>
+<circle cx="560" cy="400" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="545" y1="400" x2="575" y2="400" stroke="#ffffff" stroke-width="1.2"/>
+<text x="560" y="398.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">LT</text>
+<text x="560" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">102</text>
+<polyline points="545,400 510,400" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="318" cy="430" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="303" y1="430" x2="333" y2="430" stroke="#ffffff" stroke-width="1.2"/>
+<text x="318" y="428.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">SS</text>
+<text x="318" y="440.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">101</text>
+<text x="280" y="455" font-family="Arial, Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" fill="#c3d8f5">agitator speed</text>
+<polyline points="300,168 600,168" fill="none" stroke="#ff8f84" stroke-width="2.0" stroke-dasharray="8 3"/>
+<text x="450" y="160" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#ff8f84">LP steam 3 bar(g) header</text>
+<polyline points="545,168 545,310 516,310" fill="none" stroke="#ff8f84" stroke-width="2.0" stroke-dasharray="8 3" marker-end="url(#arr)"/>
+<g transform="rotate(0 545 245)"><path d="M536,237.8 L554,252.2 L554,237.8 L536,252.2 Z" fill="#ffd37a" stroke="#ffffff" stroke-width="1.8"/></g>
+<path d="M538.7,222.9 Q545,210.9 551.3,222.9 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="545" y1="236.9" x2="545" y2="222.9" stroke="#ffffff" stroke-width="1.5"/>
+<text x="545" y="266.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">TV-101</text>
+<text x="545" y="276.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">(FC)</text>
+<polyline points="516,440 600,440 600,470" fill="none" stroke="#ff8f84" stroke-width="2.0" stroke-dasharray="8 3" marker-end="url(#arr)"/>
+<text x="560" y="485.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">steam trap /</text>
+<text x="560" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">condensate return</text>
+<path d="M566,330 L582,330 L574,316 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/>
+<path d="M574,316 L566,302 L582,302 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/>
+<text x="588" y="320.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#ffffff">PSV-101</text>
+<text x="588" y="330.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#ffffff">3.5 barg (jacket)</text>
+<polyline points="574,330 574,322" fill="none" stroke="#b4c3d4" stroke-width="1.8" stroke-dasharray="6 3"/>
+<polyline points="480,230 480,212 610,212" fill="none" stroke="#b4c3d4" stroke-width="1.8" stroke-dasharray="6 3" marker-end="url(#arr)"/>
+<text x="540" y="205" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#b4c3d4">vent (open, breather)</text>
+<polyline points="435,460 435,560" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<g transform="rotate(0 435 505)"><path d="M426,497.8 L444,512.2 L444,497.8 L426,512.2 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/></g>
+<text x="435" y="526.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">HV-102</text>
+<circle cx="520" cy="590" r="17" fill="#0b4f9e" stroke="#ffffff" stroke-width="2"/>
+<path d="M510.65,575.55 L536.15,590 L510.65,604.45" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="520" y="620.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">P-104</text>
+<polyline points="435,560 435,590 503,590" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="537,590 560,590" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<g transform="rotate(0 585 590)"><path d="M576,582.8 L594,597.2 L594,582.8 L576,597.2 Z" fill="#ffd37a" stroke="#ffffff" stroke-width="1.8"/></g>
+<path d="M578.7,567.9 Q585,555.9 591.3,567.9 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="585" y1="581.9" x2="585" y2="567.9" stroke="#ffffff" stroke-width="1.5"/>
+<text x="585" y="611.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">XV-103</text>
+<text x="585" y="621.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">(FC)</text>
+<polyline points="594,590 640,590" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<circle cx="520" cy="540" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="505" y1="540" x2="535" y2="540" stroke="#ffffff" stroke-width="1.2"/>
+<text x="520" y="538.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">TSH</text>
+<text x="520" y="550.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">102</text>
+<text x="540" y="538.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#ff8f84">T&lt;45C permissive</text>
+<polyline points="520,525 520,506 585,506 585,560" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arrs)"/>
+<rect x="780" y="195" width="220" height="70" rx="29.166666666666668" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="890.0" y="229.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-102</text>
+<text x="890.0" y="242.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Ethanol 95 % storage 2.0 m3</text>
+<polyline points="700,150 700,170 850,170 850,195" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="740" y="143" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffa14a">from tanker / IBC</text>
+<g transform="rotate(0 740 170)"><path d="M731,162.8 L749,177.2 L749,162.8 L731,177.2 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/></g>
+<text x="740" y="191.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">HV-201</text>
+<text x="690" y="205.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">dry-break coupling</text>
+<text x="704" y="225" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="bold" fill="#6fe3a0">⏚ earth clamp</text>
+<path d="M922,195 L938,195 L930,181 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/>
+<path d="M930,181 L922,167 L938,167 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/>
+<text x="944" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#ffffff">PVRV-102</text>
+<text x="944" y="195.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#ffffff">+/-20 mbar</text>
+<polyline points="930,167 930,150 1010,150" fill="none" stroke="#b4c3d4" stroke-width="1.8" stroke-dasharray="6 3" marker-end="url(#arr)"/>
+<text x="1030" y="154" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">FA-102 -> vent header</text>
+<circle cx="1030" cy="215" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="1015" y1="215" x2="1045" y2="215" stroke="#ffffff" stroke-width="1.2"/>
+<text x="1030" y="213.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">LT</text>
+<text x="1030" y="225.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">201</text>
+<polyline points="1015,215 1000,215" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="1030" cy="255" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="1015" y1="255" x2="1045" y2="255" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="1012" y="237" width="36" height="36" fill="none" stroke="#ff8f84" stroke-width="1.5"/>
+<text x="1030" y="253.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">LSHH</text>
+<text x="1030" y="265.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">202</text>
+<polyline points="1015,255 1000,250" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="780" cy="300" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="765" y1="300" x2="795" y2="300" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="762" y="282" width="36" height="36" fill="none" stroke="#ff8f84" stroke-width="1.5"/>
+<text x="780" y="298.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">LSLL</text>
+<text x="780" y="310.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">203</text>
+<polyline points="780,285 800,265" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polyline points="890,265 890,340" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<g transform="rotate(0 890 300)"><path d="M881,292.8 L899,307.2 L899,292.8 L881,307.2 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/></g>
+<text x="890" y="321.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">HV-202</text>
+<g transform="rotate(0 890 335)"><path d="M881,327.8 L899,342.2 L899,327.8 L881,342.2 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/></g>
+<circle cx="890" cy="375" r="17" fill="#0b4f9e" stroke="#ffffff" stroke-width="2"/>
+<path d="M878.1,375 Q890,359.7 901.9,375" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="890" y="405.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">P-102</text>
+<text x="826" y="405.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">air-operated, Ex-rated; self-limiting</text>
+<polyline points="907,375 1000,375" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<g transform="rotate(0 940 375)"><path d="M931,366 L949,375 L931,384 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/><line x1="949" y1="366" x2="949" y2="384" stroke="#ffffff" stroke-width="2"/></g>
+<text x="940" y="396.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">NRV-202</text>
+<circle cx="1000" cy="335" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="1000" y="338.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">FT</text>
+<text x="1000" y="361.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">201</text>
+<polyline points="1000,350 1000,375" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="1070" cy="330" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="1055" y1="330" x2="1085" y2="330" stroke="#ffffff" stroke-width="1.2"/>
+<text x="1070" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">FQIC</text>
+<text x="1070" y="340.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">201</text>
+<polyline points="1015,335 1055,330" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polyline points="1000,375 1100,375 1100,330 1210,330 1210,260 1290,260" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<g transform="rotate(0 1160 330)"><path d="M1151,322.8 L1169,337.2 L1169,322.8 L1151,337.2 Z" fill="#ffd37a" stroke="#ffffff" stroke-width="1.8"/></g>
+<path d="M1153.7,307.9 Q1160,295.9 1166.3,307.9 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="1160" y1="321.9" x2="1160" y2="307.9" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1160" y="351.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">XV-201</text>
+<text x="1160" y="361.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">(FC)</text>
+<path d="M1092,400 L1108,400 L1100,414 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/>
+<path d="M1100,414 L1092,428 L1108,428 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/>
+<text x="1114" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#ffffff">PSV-202</text>
+<text x="1114" y="420.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#ffffff">6 barg -> T-102</text>
+<polyline points="1070,315 1070,300 1160,300 1160,310" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#arrs)"/>
+<polyline points="1030,273 1070,290" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<path d="M1290,214 Q1290,200 1365.0,200 Q1440,200 1440,214 L1440,466 Q1440,480 1365.0,480 Q1290,480 1290,466 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1365.0" y="338.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-103</text>
+<text x="1365.0" y="352.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Extraction tank</text>
+<text x="1365.0" y="363.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">2.0 m3 · 40 C · N2</text>
+<polyline points="640,590 1240,590 1240,360 1290,360" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="900" y="583" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ff8f84">S07 hydrolysate &lt;45 C only (via XV-103)</text>
+<polyline points="1180,120 1365,120 1365,200" fill="none" stroke="#6fe3a0" stroke-width="2.0" stroke-dasharray="10 3 2 3" marker-end="url(#arr)"/>
+<text x="1250" y="113" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#6fe3a0">N2 pad</text>
+<g transform="rotate(0 1280 120)"><path d="M1271,112.8 L1289,127.2 L1289,112.8 L1271,127.2 Z" fill="#ffd37a" stroke="#ffffff" stroke-width="1.8"/></g>
+<path d="M1273.7,97.9 Q1280,85.9 1286.3,97.9 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="1280" y1="111.9" x2="1280" y2="97.9" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1280" y="141.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">PCV-301</text>
+<text x="1280" y="151.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">(FO)</text>
+<path d="M1412,200 L1428,200 L1420,186 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/>
+<path d="M1420,186 L1412,172 L1428,172 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/>
+<text x="1434" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#ffffff">PVRV-103</text>
+<text x="1434" y="200.8" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="start" font-weight="bold" fill="#ffffff">+/-20 mbar</text>
+<polyline points="1420,172 1420,150 1500,150" fill="none" stroke="#b4c3d4" stroke-width="1.8" stroke-dasharray="6 3" marker-end="url(#arr)"/>
+<text x="1500" y="154" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">FA-103 -> VH-101</text>
+<circle cx="1500" cy="250" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="1485" y1="250" x2="1515" y2="250" stroke="#ffffff" stroke-width="1.2"/>
+<text x="1500" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">LT</text>
+<text x="1500" y="260.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">301</text>
+<polyline points="1485,250 1440,250" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="1500" cy="300" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="1485" y1="300" x2="1515" y2="300" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="1482" y="282" width="36" height="36" fill="none" stroke="#ff8f84" stroke-width="1.5"/>
+<text x="1500" y="298.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">LSHH</text>
+<text x="1500" y="310.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">302</text>
+<polyline points="1485,300 1440,290" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="1500" cy="350" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="1485" y1="350" x2="1515" y2="350" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="1482" y="332" width="36" height="36" fill="none" stroke="#ff8f84" stroke-width="1.5"/>
+<text x="1500" y="348.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">LSLL</text>
+<text x="1500" y="360.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">303</text>
+<polyline points="1485,350 1440,350" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="1500" cy="400" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="1485" y1="400" x2="1515" y2="400" stroke="#ffffff" stroke-width="1.2"/>
+<text x="1500" y="398.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">TT</text>
+<text x="1500" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">103</text>
+<polyline points="1485,400 1440,400" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="1500" cy="450" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="1485" y1="450" x2="1515" y2="450" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="1482" y="432" width="36" height="36" fill="none" stroke="#ff8f84" stroke-width="1.5"/>
+<text x="1500" y="448.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">AT</text>
+<text x="1500" y="460.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">301</text>
+<text x="1500" y="470.2" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">O2</text>
+<polyline points="1485,450 1440,440" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polyline points="1365,480 1365,540 1420,540" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="1365" y="555" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffa14a">to P-103 (P&amp;ID-02)</text>
+<g transform="rotate(0 1365 515)"><path d="M1356,507.8 L1374,522.2 L1374,507.8 L1356,522.2 Z" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8"/></g>
+<text x="1365" y="536.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" text-anchor="middle" font-weight="bold" fill="#ffffff">HV-301</text>
+<rect x="710" y="150" width="760" height="460" rx="0" fill="none" stroke="#ffb066" stroke-width="1.6" stroke-dasharray="3 4" opacity="1"/>
+<text x="722" y="625.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#ffb066">BUND 25 m² (>=110 % of largest vessel T-102 = 2.2 m³); sloped to sump; AR-foam / water-spray deluge</text>
+<circle cx="1210" cy="440" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="1195" y1="440" x2="1225" y2="440" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="1192" y="422" width="36" height="36" fill="none" stroke="#ff8f84" stroke-width="1.5"/>
+<text x="1210" y="438.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">GD</text>
+<text x="1210" y="450.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">301</text>
+<text x="1210" y="460.2" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">LEL</text>
+<text x="1180" y="470.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#ff8f84">gas detector (20 / 40 % LEL)</text>
+<circle cx="760" cy="330" r="15" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="745" y1="330" x2="775" y2="330" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="742" y="312" width="36" height="36" fill="none" stroke="#ff8f84" stroke-width="1.5"/>
+<text x="760" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="middle" font-weight="bold" fill="#ffffff">GD</text>
+<text x="760" y="340.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">302</text>
+<text x="760" y="350.2" font-family="Arial, Helvetica, sans-serif" font-size="8.2" text-anchor="middle" font-weight="normal" fill="#ffffff">LEL</text>
+<rect x="40" y="690" width="560" height="96" rx="0" fill="#0d5db0" stroke="#ff8f84" stroke-width="1.3" opacity="1"/>
+<text x="48" y="704" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ff8f84">SAFETY INTERLOCKS (cause -> effect)</text>
+<text x="48" y="720" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">SIF-01  LSHH-302 / LSHH-202 or FQIC-201 total  ->  close XV-201, stop P-102 air supply (overfill of T-103)</text>
+<text x="48" y="734" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">SIF-02  AT-301 O2 > 8 %  or  LSLL-303  ->  stop P-103 + US generators (see P&amp;ID-02)</text>
+<text x="48" y="748" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">SIF-03  GD-301/302 > 40 % LEL  ->  ESD-1: stop pumps, close XV-201/103, isolate steam &amp; power to non-Ex items</text>
+<text x="48" y="762" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">PERMISSIVE  TSH-102 (T &lt; 45 C)  ->  open XV-103 (prevents hot slurry meeting ethanol; HAZOP H-2.3, H-3.8)</text>
+<text x="48" y="776" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">SIF-04  LSLL-203 low-low  ->  stop P-102 (dry-run / seal damage)</text>
+<rect x="10" y="10" width="1580" height="980" rx="0" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="1"/>
+<rect x="1080" y="882" width="505" height="104" rx="0" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8" opacity="1"/>
+<line x1="1080" y1="916" x2="1585" y2="916" stroke="#ffffff"/>
+<line x1="1430" y1="916" x2="1430" y2="986" stroke="#ffffff"/>
+<text x="1088" y="904.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#ffffff">RESVERATROL FROM GRAPE POMACE — 100 kg/day PILOT PLANT</text>
+<text x="1088" y="936" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#ffffff">P&amp;ID-01  Buffer · Enzyme Reactor · Ethanol Storage &amp;</text>
+<text x="1088" y="952" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">HAZOP Nodes N2 and N3 (T-101, R-101, T-102, P-102, T-103)</text>
+<text x="1088" y="970" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="bold" fill="#ff8f84">Conceptual design for HAZOP — not for construction</text>
+<text x="1438" y="936" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#ffffff">Dwg: RV-PID-001</text>
+<text x="1438" y="954" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#ffffff">Rev: A  (for HAZOP)</text>
+<text x="1438" y="972" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#ffffff">Author: K. S. Malode</text>
+<rect x="25" y="888" width="560" height="96" rx="0" fill="#0d5db0" stroke="#ffffff" stroke-width="1.2" opacity="1"/>
+<text x="33" y="903" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">LEGEND</text>
+<polyline points="35,920 75,920" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<text x="81" y="923" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Process (aqueous / slurry)</text>
+<polyline points="310,920 350,920" fill="none" stroke="#ffa14a" stroke-width="2.4"/>
+<text x="356" y="923" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Ethanol / ethanol–water (flammable)</text>
+<polyline points="35,935 75,935" fill="none" stroke="#ff8f84" stroke-width="2.0" stroke-dasharray="8 3"/>
+<text x="81" y="938" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Steam / hot water</text>
+<polyline points="310,935 350,935" fill="none" stroke="#5ec8ff" stroke-width="2.0"/>
+<text x="356" y="938" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Cooling / chilled water</text>
+<polyline points="35,950 75,950" fill="none" stroke="#6fe3a0" stroke-width="2.0" stroke-dasharray="10 3 2 3"/>
+<text x="81" y="953" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Nitrogen</text>
+<polyline points="310,950 350,950" fill="none" stroke="#b4c3d4" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="356" y="953" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Vent / relief</text>
+<polyline points="35,965 75,965" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="81" y="968" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Instrument signal</text>
+<polyline points="310,965 350,965" fill="none" stroke="#e8b84a" stroke-width="2.8"/>
+<text x="356" y="968" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Solids / powder</text>
+<rect x="600" y="888" width="468" height="96" rx="0" fill="#0d5db0" stroke="#ffffff" stroke-width="1.2" opacity="1"/>
+<text x="608" y="903" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">NOTES</text>
+<text x="608" y="918.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#ffffff">Normal batch: 301 L buffer + 43 kg pomace + enzymes -> R-101 (3 h @ 48 C, 10 min @ 90 C, cool to 40 C).</text>
+<text x="608" y="929.5" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#ffffff">Then 844 L ethanol (95 %) metered to T-103; slurry brought to 70 % v/v EtOH.</text>
+<text x="608" y="941.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#ffffff">Open vent on R-101 (aqueous). Jacket steam T-limited by TIC-101 + independent TSHH.</text>
+<text x="608" y="952.5" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#ffffff">Ethanol area: bonding/earthing of IBC/tanker/T-102/T-103/piping; dip-leg fill.</text>
+<text x="608" y="964.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#ffffff">FC = fail closed, FO = fail open; red square = safety instrumented function.</text></svg>
