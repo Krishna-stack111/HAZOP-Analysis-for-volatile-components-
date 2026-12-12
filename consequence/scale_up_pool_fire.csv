@@ -1,0 +1,5 @@
+scale,volume_L,bund_m2,pool_dia_m,heat_release_MW,r_5kWm2_m,r_2kWm2_m
+Lab bench (0.5 L),0.5,0.1,0.36,0.03,0.0,0.0
+Pilot (this plant),1145,25,5.64,6.52,2.5,5.2
+10x (1 t/day),11450,120,12.36,31.28,5.1,10.7
+50x (5 t/day),57250,400,22.57,104.27,8.9,18.8

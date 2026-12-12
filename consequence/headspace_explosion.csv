@@ -1,0 +1,2 @@
+id,scenario,material,ethanol_mass_kg,energy_MJ,tnt_equiv_kg,r_55kPa_m,r_20_7kPa_m,r_6_9kPa_m
+SC-07,"T-103 headspace deflagration (stoichiometric, 0.85 m3)",Ethanol vapour,0.095,2.55,0.109,2.1,3.8,8.4
