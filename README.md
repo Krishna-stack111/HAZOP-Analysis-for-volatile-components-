@@ -353,8 +353,7 @@ Six ethanol release scenarios plus a vessel-headspace deflagration were screened
 
 ## 11. Scale-up: from lab to pilot to plant
 
-![Scale-up](figures/scale_up_hazard_distance.png)
-
+![Scale-up](figure/scale_up_hazard_distance.png)
 | | Lab (0.5 kg) | Pilot (this study) | 1 t/day | 5 t/day |
 |---|---|---|---|---|
 | 95 % ethanol per batch | ≈ 4 L | 844 L | ≈ 8,400 L | ≈ 42,000 L |
