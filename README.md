@@ -84,8 +84,12 @@ Where the handbook was internally inconsistent I corrected it and said so (list 
 The process runs as one batch per day (100 kg wet pomace). The overall PFD above shows the 11 HAZOP nodes as dashed zones and a 20-stream table. Below, each node is shown as a crop of the same PFD, with what happens and what makes it hazardous.
 
 ### Node N1 — Pomace receipt, drying and milling
+
 ![N1](docs/images/stages/PFD_N1.png)
-100 kg wet pomace (60 % moisture) → belt dryer at 55 C (never > 70 C: trans-resveratrol isomerises) → 43.5 kg dry → hammer mill under N₂ → 43.0 kg ground powder (0.5–1 mm). **Hazards:** combustible dust, dryer overheating/self-heating, tramp metal sparks in the mill. Drawing: [P&ID-06](diagrams/pid/PID-06_pomace_drying_milling.png).
+
+100 kg wet pomace (60 % moisture) → belt dryer at 55 C (never > 70 C: trans-resveratrol isomerises) → 43.5 kg dry → hammer mill under N₂ → 43.0 kg ground powder (0.5–1 mm). **Hazards:** combustible dust, dryer overheating/self-heating, tramp metal sparks in the mill. Drawing:
+
+[P&ID-06](diagrams/pid/PID-06_pomace_drying_milling.png).
 
 ### Node N2 — Buffer preparation and enzymatic hydrolysis
 ![N2](docs/images/stages/PFD_N2.png)
