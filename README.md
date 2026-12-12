@@ -120,6 +120,7 @@ N₂-purged decanter (marc ≈ 77 kg wet, holds ≈ 29 L ethanol) → surge tank
 ### Node N6 — Vacuum evaporation
 
 ![N6](docs/images/stages/PFD_N6.png)
+
 Falling-film evaporator at 80–100 mbar(a), 45 C (hot-water heating ≤ 60 C), 15× concentration (1,104 L → 74 L). **Hazards:** air ingress into ethanol vapour, loss of condenser cooling, foaming.
 
 ### Node N7 — Ethanol recovery column
