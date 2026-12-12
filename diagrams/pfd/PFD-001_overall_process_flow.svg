@@ -1,0 +1,500 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1470" viewBox="0 0 2000 1470"><rect width="100%" height="100%" fill="#06306b"/><defs><pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0 L0 0 0 20" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="0.6"/></pattern><pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0 L0 0 0 100" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="0.9"/></pattern></defs><rect width="100%" height="100%" fill="url(#g1)"/><rect width="100%" height="100%" fill="url(#g2)"/><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5ec8ff"/></marker></defs><text x="1000.0" y="42" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#ffffff">PROCESS FLOW DIAGRAM — RESVERATROL EXTRACTION FROM GRAPE POMACE (UEAE ROUTE), 100 kg/day PILOT</text>
+<text x="1000.0" y="64" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#c3d8f5">Basis: 1 batch/day · 43 kg dry pomace · 844 L ethanol (95 %) per extraction · stream numbers refer to table below</text>
+<rect x="30" y="90" width="470" height="300" rx="8" fill="#e0b86a" stroke="#e0b86a" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="30" y="90" width="470" height="300" rx="8" fill="none" stroke="#e0b86a" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="38" y="104.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#e0b86a">N1  Receipt · drying · milling</text>
+<rect x="520" y="90" width="360" height="300" rx="8" fill="#6fe3a0" stroke="#6fe3a0" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="520" y="90" width="360" height="300" rx="8" fill="none" stroke="#6fe3a0" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="528" y="104.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#6fe3a0">N2  Buffer + enzymatic hydrolysis</text>
+<rect x="900" y="90" width="330" height="300" rx="8" fill="#ffb066" stroke="#ffb066" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="900" y="90" width="330" height="300" rx="8" fill="none" stroke="#ffb066" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="908" y="104.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#ffb066">N3  Ethanol storage &amp; transfer</text>
+<rect x="1250" y="90" width="450" height="300" rx="8" fill="#ff8f84" stroke="#ff8f84" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="1250" y="90" width="450" height="300" rx="8" fill="none" stroke="#ff8f84" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="1258" y="104.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#ff8f84">N4  Ultrasonic recirculation loop</text>
+<rect x="1720" y="90" width="250" height="300" rx="8" fill="#c58be8" stroke="#c58be8" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="1720" y="90" width="250" height="300" rx="8" fill="none" stroke="#c58be8" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="1728" y="104.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c58be8">N5  Solid–liquid separation</text>
+<rect x="30" y="440" width="470" height="330" rx="8" fill="#4fe0c4" stroke="#4fe0c4" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="30" y="440" width="470" height="330" rx="8" fill="none" stroke="#4fe0c4" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="38" y="454.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#4fe0c4">N6  Evaporation (vacuum)</text>
+<rect x="520" y="440" width="470" height="330" rx="8" fill="#ff9a52" stroke="#ff9a52" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="520" y="440" width="470" height="330" rx="8" fill="none" stroke="#ff9a52" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="528" y="454.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#ff9a52">N7  Ethanol recovery column</text>
+<rect x="1010" y="440" width="470" height="330" rx="8" fill="#6cc0ff" stroke="#6cc0ff" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="1010" y="440" width="470" height="330" rx="8" fill="none" stroke="#6cc0ff" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="1018" y="454.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#6cc0ff">N8  Resin adsorption / elution</text>
+<rect x="1500" y="440" width="470" height="330" rx="8" fill="#c58be8" stroke="#c58be8" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="1500" y="440" width="470" height="330" rx="8" fill="none" stroke="#c58be8" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="1508" y="454.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c58be8">N9  Thin-film evaporator</text>
+<rect x="1010" y="800" width="470" height="250" rx="8" fill="#ff8f84" stroke="#ff8f84" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="1010" y="800" width="470" height="250" rx="8" fill="none" stroke="#ff8f84" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="1018" y="814.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#ff8f84">N10  Spray drying &amp; packing</text>
+<rect x="30" y="800" width="960" height="250" rx="8" fill="#c3d8f5" stroke="#c3d8f5" stroke-width="1.5" stroke-dasharray="10 5" opacity="0.07"/>
+<rect x="30" y="800" width="960" height="250" rx="8" fill="none" stroke="#c3d8f5" stroke-width="1.5" stroke-dasharray="10 5" opacity="1"/>
+<text x="38" y="814.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c3d8f5">N11  Utilities (steam · cooling water · N2 · instrument air · vent / drain)</text>
+<rect x="50" y="150" width="90" height="70" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="95.0" y="183.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">H-101</text>
+<text x="95.0" y="197.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Receiving</text>
+<text x="95.0" y="208.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">hopper</text>
+<rect x="185" y="150" width="120" height="70" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="245.0" y="183.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">D-101</text>
+<text x="245.0" y="197.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Belt dryer 55 C</text>
+<rect x="345" y="150" width="100" height="70" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="395.0" y="183.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">M-101</text>
+<text x="395.0" y="197.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Hammer mill</text>
+<polyline points="140,185 185,185" fill="none" stroke="#e8b84a" stroke-width="2.8" marker-end="url(#arr)"/>
+<polyline points="305,185 345,185" fill="none" stroke="#e8b84a" stroke-width="2.8" marker-end="url(#arr)"/>
+<rect x="345" y="260" width="100" height="50" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="395.0" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">CY/BH-101</text>
+<text x="395.0" y="297.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">cyclone+baghouse</text>
+<polyline points="395,220 395,260" fill="none" stroke="#b4c3d4" stroke-width="1.8" stroke-dasharray="6 3" marker-end="url(#arr)"/>
+<polyline points="245,150 245,120 320,120" fill="none" stroke="#b4c3d4" stroke-width="1.8" stroke-dasharray="6 3" marker-end="url(#arr)"/>
+<text x="325" y="123.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S02 exhaust</text>
+<polyline points="30,185 50,185" fill="none" stroke="#e8b84a" stroke-width="2.8" marker-end="url(#arr)"/>
+<text x="34" y="172.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S01</text>
+<text x="150" y="178.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S03</text>
+<text x="312" y="178.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S04</text>
+<polyline points="445,185 520,185 560,185" fill="none" stroke="#e8b84a" stroke-width="2.8" marker-end="url(#arr)"/>
+<text x="470" y="178.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S04</text>
+<text x="60" y="335.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">N2 blanket on mill / cyclone / baghouse; explosion vents; magnet + stone trap</text>
+<text x="60" y="350.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">Combustible dust: Zone 20/21 inside mill, cyclone, baghouse; Zone 22 outside — explosion isolation</text>
+<path d="M540,144 Q540,130 580.0,130 Q620,130 620,144 L620,246 Q620,260 580.0,260 Q540,260 540,246 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="580.0" y="193.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-101</text>
+<text x="580.0" y="207.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Buffer</text>
+<text x="580.0" y="218.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">prep</text>
+<path d="M690,134 Q690,120 750.0,120 Q810,120 810,134 L810,276 Q810,290 750.0,290 Q690,290 690,276 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<path d="M684,179.5 L684,272 Q684,293 750.0,293 Q816,293 816,272 L816,179.5" fill="none" stroke="#ff8f84" stroke-width="1.6"/>
+<line x1="750.0" y1="104" x2="750.0" y2="268" stroke="#ffffff" stroke-width="2"/>
+<line x1="734.0" y1="268" x2="766.0" y2="268" stroke="#ffffff" stroke-width="3"/>
+<circle cx="750.0" cy="96" r="8" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.6"/>
+<text x="750.0" y="99" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="bold" fill="#ffffff">M</text>
+<text x="750.0" y="203.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">R-101</text>
+<text x="750.0" y="217.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Enzyme reactor</text>
+<text x="750.0" y="228.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">48 C / 3 h</text>
+<polyline points="620,220 690,220" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="626" y="212.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S05</text>
+<polyline points="560,185 560,150" fill="none" stroke="#e8b84a" stroke-width="2.8"/>
+<polyline points="750,105 750,96" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<text x="760" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S06 enzyme</text>
+<polyline points="810,250 850,250 850,330 905,330" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="812" y="244.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S07</text>
+<text x="540" y="320" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#c3d8f5">Steam jacket: 48 C hydrolysis, 90 C inactivation, cool to 40 C</text>
+<text x="540" y="334" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ff8f84">Ethanol permissive: T &lt; 45 C before S08 contact</text>
+<rect x="920" y="140" width="130" height="55" rx="22.916666666666668" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="985.0" y="166.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-102</text>
+<text x="985.0" y="179.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">EtOH 95 %</text>
+<text x="985.0" y="191.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">2.0 m3</text>
+<circle cx="985" cy="250" r="17" fill="#0b4f9e" stroke="#ffffff" stroke-width="2"/>
+<path d="M973.1,250 Q985,234.7 996.9,250" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="985" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">P-102</text>
+<polyline points="985,195 985,233" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="985,267 985,300 1130,300" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="1000" y="290.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S08  844 L/batch</text>
+<polyline points="950,120 1060,120" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="955" y="113.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">tanker / IBC unloading (bonded, dry-break)</text>
+<path d="M1135,174 Q1135,160 1170.0,160 Q1205,160 1205,174 L1205,246 Q1205,260 1170.0,260 Q1135,260 1135,246 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1170.0" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-103</text>
+<text x="1170.0" y="222.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Extract</text>
+<text x="1170.0" y="233.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">2.0 m3</text>
+<polyline points="1130,300 1170,300 1170,260" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="905,330 1170,330 1170,300" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="1290" cy="300" r="17" fill="#0b4f9e" stroke="#ffffff" stroke-width="2"/>
+<path d="M1280.65,285.55 L1306.15,300 L1280.65,314.45" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="1290" y="330.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">P-103</text>
+<rect x="1360" y="150" width="150" height="70" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1435.0" y="183.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">US-101</text>
+<text x="1435.0" y="197.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">4 x 50 L flow cells</text>
+<text x="1435.0" y="208.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">40 kHz, 30 kW</text>
+<rect x="1360" y="270" width="100" height="30" rx="15.0" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<path d="M1370,291.0 L1390.0,279.0 L1410.0,291.0 L1430.0,279.0 L1450,291.0" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1410.0" y="313.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">E-101</text>
+<text x="1410.0" y="325" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff">loop cooler 30 kW</text>
+<polyline points="1205,215 1250,215 1250,300 1273,300" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="1307,300 1340,300 1340,185 1360,185" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="1510,185 1560,185 1560,285 1460,285" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="1360,285 1330,285 1330,128 1170,128 1170,160" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="1250" y="122.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">recirc 12 m3/h  (S09)</text>
+<polyline points="1560,285 1640,285 1640,330 1730,330" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="1565" y="277.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S09 to separation</text>
+<text x="1265" y="355" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ff8f84">40 C normal; 50 C alarm; 55 C trip of US generators</text>
+<text x="1265" y="369" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ff8f84">Transducers in Ex zone -> Ex-rated or remote generators</text>
+<rect x="1740" y="140" width="100" height="60" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1790.0" y="168.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">DC-101</text>
+<text x="1790.0" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Decanter</text>
+<text x="1790.0" y="193.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">(N2 purged)</text>
+<rect x="1740" y="240" width="100" height="60" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1790.0" y="268.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">FP-101</text>
+<text x="1790.0" y="282.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Plate &amp; frame</text>
+<text x="1790.0" y="293.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">filter press</text>
+<path d="M1880,164 Q1880,150 1917.5,150 Q1955,150 1955,164 L1955,256 Q1955,270 1917.5,270 Q1880,270 1880,256 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1917.5" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-104</text>
+<text x="1917.5" y="222.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Clarified</text>
+<text x="1917.5" y="233.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">extract</text>
+<polyline points="1840,170 1880,190" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="1790,200 1790,240" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="1840,270 1880,245" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="1790,140 1790,118" fill="none" stroke="#e8b84a" stroke-width="2.8" marker-end="url(#arr)"/>
+<text x="1800" y="128.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S10 marc</text>
+<polyline points="1730,330 1790,330 1790,300" fill="none" stroke="#ffa14a" stroke-width="2.4"/>
+<text x="1790" y="372" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#c3d8f5">S11 extract to N6 via T-104</text>
+<polyline points="1917,270 1917,415 30,415 30,520" fill="none" stroke="#ffa14a" stroke-width="2.4"/>
+<path d="M60,514 Q60,500 102.5,500 Q145,500 145,514 L145,606 Q145,620 102.5,620 Q60,620 60,606 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="102.5" y="558.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">FFE-101</text>
+<text x="102.5" y="572.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Falling-film</text>
+<text x="102.5" y="583.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">evaporator</text>
+<rect x="200" y="520" width="90" height="30" rx="15.0" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<path d="M210,541.0 L227.0,529.0 L245.0,541.0 L263.0,529.0 L280,541.0" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+<text x="245.0" y="563.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">E-102</text>
+<text x="245.0" y="575" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff">condenser</text>
+<path d="M330,534 Q330,520 365.0,520 Q400,520 400,534 L400,596 Q400,610 365.0,610 Q330,610 330,596 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="365.0" y="563.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-110</text>
+<text x="365.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Cond.</text>
+<text x="365.0" y="588.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">receiver</text>
+<rect x="200" y="640" width="90" height="50" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="245.0" y="663.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">VP-101</text>
+<text x="245.0" y="677.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Vacuum pump</text>
+<polyline points="30,520 60,520" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="34" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S11</text>
+<polyline points="145,540 200,535" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="290,535 330,535" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="245,550 245,640" fill="none" stroke="#b4c3d4" stroke-width="1.8" stroke-dasharray="6 3" marker-end="url(#arr)"/>
+<polyline points="102,620 102,700 150,700" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="60" y="716" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#c3d8f5">S12 concentrate (≈74 L)</text>
+<text x="200" y="730" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ff8f84">80-100 mbar(a), 45 C; hot-water heating (≤60 C)</text>
+<text x="200" y="744" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ff8f84">N2 bleed for vacuum control (not air)</text>
+<polyline points="400,565 520,565" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="410" y="558.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S13 condensate</text>
+<path d="M560,484 Q560,470 595.0,470 Q630,470 630,484 L630,676 Q630,690 595.0,690 Q560,690 560,676 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="595.0" y="578.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">C-101</text>
+<text x="595.0" y="592.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Packed</text>
+<text x="595.0" y="603.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">column</text>
+<line x1="564" y1="531.6" x2="626" y2="531.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="564" y1="553.6" x2="626" y2="553.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="564" y1="575.6" x2="626" y2="575.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="564" y1="597.6" x2="626" y2="597.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="564" y1="619.6" x2="626" y2="619.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="700" y="480" width="90" height="30" rx="15.0" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<path d="M710,501.0 L727.0,489.0 L745.0,501.0 L763.0,489.0 L780,501.0" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+<text x="745.0" y="523.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">E-104</text>
+<text x="745.0" y="535" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff">condenser</text>
+<path d="M830,493.3333333333333 Q830,480 865.0,480 Q900,480 900,493.3333333333333 L900,546.6666666666666 Q900,560 865.0,560 Q830,560 830,546.6666666666666 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="865.0" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">V-102</text>
+<text x="865.0" y="532.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Reflux</text>
+<text x="865.0" y="543.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">drum</text>
+<rect x="560" y="715" width="90" height="30" rx="15.0" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<path d="M570,736.0 L587.0,724.0 L605.0,736.0 L623.0,724.0 L640,736.0" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+<text x="605.0" y="758.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">E-103</text>
+<text x="605.0" y="770" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff">reboiler (steam)</text>
+<circle cx="740" cy="650" r="17" fill="#0b4f9e" stroke="#ffffff" stroke-width="2"/>
+<path d="M730.65,635.55 L756.15,650 L730.65,664.45" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="740" y="680.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">P-701</text>
+<polyline points="520,565 560,565" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="630,495 700,495" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="790,495 830,495" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="865,560 865,650 757,650" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="723,650 595,650 595,640" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="865,560 950,560 950,425" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="870" y="552.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S14 95 % EtOH</text>
+<text x="956" y="520.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S14 -> T-102 (N3)</text>
+<text x="956" y="530.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">recycled ethanol</text>
+<polyline points="595,690 595,715" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="560,745 530,745 530,770" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="500" y="760.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S15 bottoms</text>
+<path d="M1030,514 Q1030,500 1065.0,500 Q1100,500 1100,514 L1100,586 Q1100,600 1065.0,600 Q1030,600 1030,586 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1065.0" y="548.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-107</text>
+<text x="1065.0" y="562.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Load tank</text>
+<path d="M1190,484 Q1190,470 1230.0,470 Q1270,470 1270,484 L1270,676 Q1270,690 1230.0,690 Q1190,690 1190,676 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1230.0" y="578.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">A-101A</text>
+<text x="1230.0" y="592.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">AB-8 resin</text>
+<text x="1230.0" y="603.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">106 L</text>
+<line x1="1194" y1="531.6" x2="1266" y2="531.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="1194" y1="553.6" x2="1266" y2="553.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="1194" y1="575.6" x2="1266" y2="575.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="1194" y1="597.6" x2="1266" y2="597.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="1194" y1="619.6" x2="1266" y2="619.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M1300,484 Q1300,470 1340.0,470 Q1380,470 1380,484 L1380,676 Q1380,690 1340.0,690 Q1300,690 1300,676 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1340.0" y="578.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">A-101B</text>
+<text x="1340.0" y="592.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">AB-8 resin</text>
+<text x="1340.0" y="603.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">(standby)</text>
+<line x1="1304" y1="531.6" x2="1376" y2="531.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="1304" y1="553.6" x2="1376" y2="553.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="1304" y1="575.6" x2="1376" y2="575.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="1304" y1="597.6" x2="1376" y2="597.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="1304" y1="619.6" x2="1376" y2="619.6" stroke="#8fb8e8" stroke-width="1" stroke-dasharray="3 2"/>
+<circle cx="1140" cy="640" r="17" fill="#0b4f9e" stroke="#ffffff" stroke-width="2"/>
+<path d="M1130.65,625.55 L1156.15,640 L1130.65,654.45" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="1140" y="670.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">P-108</text>
+<polyline points="1065,600 1065,640 1123,640" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="1157,640 1190,640" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="1032" y="480.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S16 load (≈30 % EtOH, pH 4)</text>
+<rect x="1030" y="700" width="130" height="55" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1095.0" y="725.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">EB-801</text>
+<text x="1095.0" y="739.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Eluent blending</text>
+<text x="1095.0" y="751.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">(EtOH + water, 4 steps)</text>
+<polyline points="1160,725 1230,725 1230,690" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="1170" y="718.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">30/60/80/95 %</text>
+<polyline points="1230,470 1230,440 1420,440" fill="none" stroke="#ffa14a" stroke-width="2.4"/>
+<text x="1250" y="455" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#c3d8f5">S17 / S18 fractions (diverter)</text>
+<polyline points="150,700 150,785 1003,785 1003,550 1030,550" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="160" y="779" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#c3d8f5">S12 -> S16 (dilute to ~30 % EtOH, pH 4.0)</text>
+<path d="M1530,504 Q1530,490 1575.0,490 Q1620,490 1620,504 L1620,606 Q1620,620 1575.0,620 Q1530,620 1530,606 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1575.0" y="553.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">TFE-101</text>
+<text x="1575.0" y="567.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Thin-film</text>
+<text x="1575.0" y="578.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">evaporator</text>
+<rect x="1670" y="510" width="80" height="30" rx="15.0" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<path d="M1680,531.0 L1694.0,519.0 L1710.0,531.0 L1726.0,519.0 L1740,531.0" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1710.0" y="553.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#ffffff">E-106</text>
+<text x="1710.0" y="565" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff">condenser</text>
+<path d="M1790,523.3333333333334 Q1790,510 1825.0,510 Q1860,510 1860,523.3333333333334 L1860,576.6666666666666 Q1860,590 1825.0,590 Q1790,590 1790,576.6666666666666 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1825.0" y="548.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-111</text>
+<text x="1825.0" y="562.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Cond. to</text>
+<text x="1825.0" y="573.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">recovery</text>
+<polyline points="1420,520 1530,530" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="1425" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S18  F3</text>
+<polyline points="1620,525 1670,525" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="1750,525 1790,525" fill="none" stroke="#ffa14a" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="1575,620 1575,680 1560,700" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="1500" y="665" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#c3d8f5">S19 conc. (~6 L)</text>
+<text x="1510" y="745" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ff8f84">40 C, 50 mbar(a); double mechanical seal w/ N2 barrier</text>
+<path d="M1030,854 Q1030,840 1070.0,840 Q1110,840 1110,854 L1110,926 Q1110,940 1070.0,940 Q1030,940 1030,926 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1070.0" y="888.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">T-109</text>
+<text x="1070.0" y="902.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Dryer feed</text>
+<path d="M1190,844 Q1190,830 1240.0,830 Q1290,830 1290,844 L1290,956 Q1290,970 1240.0,970 Q1190,970 1190,956 Z" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1240.0" y="898.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">SD-101</text>
+<text x="1240.0" y="912.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Spray dryer</text>
+<text x="1240.0" y="923.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">150/75 C</text>
+<rect x="1330" y="850" width="90" height="50" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1375.0" y="873.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">CY/BF-102</text>
+<text x="1375.0" y="887.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">cyclone + filter</text>
+<rect x="1330" y="930" width="90" height="40" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="1375.0" y="948.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">PK-101</text>
+<text x="1375.0" y="962.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">powder pack</text>
+<polyline points="1110,890 1190,890" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="1290,875 1330,875" fill="none" stroke="#e8b84a" stroke-width="2.8" marker-end="url(#arr)"/>
+<polyline points="1375,900 1375,930" fill="none" stroke="#e8b84a" stroke-width="2.8" marker-end="url(#arr)"/>
+<polyline points="1560,700 1560,790 1070,790 1070,840" fill="none" stroke="#ffffff" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="1380" y="783" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ff8f84">S19 feed (EtOH-limit check)</text>
+<text x="1330" y="985.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" text-anchor="start" font-weight="normal" fill="#c3d8f5">S20 powder 0.2–0.4 kg/day</text>
+<text x="1330" y="1000" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ff8f84">Combustible dust: Zone 20 inside / 22 outside; LEL on exhaust</text>
+<rect x="60" y="850" width="135" height="70" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="127.5" y="883.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">B-101</text>
+<text x="127.5" y="897.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Steam boiler</text>
+<text x="127.5" y="908.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">3 bar(g)</text>
+<rect x="215" y="850" width="135" height="70" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="282.5" y="883.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">CT-101</text>
+<text x="282.5" y="897.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Cooling tower</text>
+<text x="282.5" y="908.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">+ chiller</text>
+<rect x="370" y="850" width="135" height="70" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="437.5" y="883.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">N2-101</text>
+<text x="437.5" y="897.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">N2 generator</text>
+<text x="437.5" y="908.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">+ receiver</text>
+<rect x="525" y="850" width="135" height="70" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="592.5" y="883.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">AC-101</text>
+<text x="592.5" y="897.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Instrument air</text>
+<text x="592.5" y="908.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">7 bar</text>
+<rect x="680" y="850" width="135" height="70" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="747.5" y="883.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">VH-101</text>
+<text x="747.5" y="897.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Vent header +</text>
+<text x="747.5" y="908.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">flame arresters</text>
+<rect x="835" y="850" width="135" height="70" rx="4" fill="#0d5db0" stroke="#ffffff" stroke-width="2"/>
+<text x="902.5" y="883.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#ffffff">WT-101</text>
+<text x="902.5" y="897.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">Closed drain /</text>
+<text x="902.5" y="908.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#ffffff">waste tank</text>
+<text x="60" y="960" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#c3d8f5">Steam: R-101 jacket, E-103 reboiler, hot-water loops (FFE / TFE) and air heater (D-101).</text>
+<text x="60" y="976" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#c3d8f5">Cooling water: E-101 (30 kW), E-102, E-104, E-106.   Nitrogen: M-101, T-103, T-104, DC-101, SD-101 purge, seal barriers.</text>
+<text x="60" y="992" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#ff8f84">Common-cause failure of cooling water or N2 is analysed as Node 11 (ESD-2, see P&amp;ID-07).</text>
+<text x="30" y="1070" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#ffffff">STREAM TABLE (per daily batch; values from scripts/design_basis.py — handbook basis + assumptions A-xx)</text>
+<rect x="28" y="1080" width="984" height="18" rx="0" fill="#1e78d0" stroke="#ffffff" stroke-width="1.5" opacity="1"/>
+<text x="34" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">ID</text>
+<text x="74" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">Description</text>
+<text x="374" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">Phase</text>
+<text x="454" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">Quantity</text>
+<text x="669" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">T °C</text>
+<text x="714" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">P barg</text>
+<text x="769" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">Note</text>
+<rect x="28" y="1098" width="984" height="17" rx="0" fill="#0d5db0" stroke="none" stroke-width="0" opacity="1"/>
+<text x="34" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S01</text>
+<text x="74" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Fresh grape pomace</text>
+<text x="374" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Solid (wet)</text>
+<text x="454" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">100 kg</text>
+<text x="669" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">25</text>
+<text x="714" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.0</text>
+<text x="769" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">60 % moisture</text>
+<text x="34" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S02</text>
+<text x="74" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Moist exhaust air</text>
+<text x="374" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Gas</text>
+<text x="454" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">56.5 kg water removed</text>
+<text x="669" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">45</text>
+<text x="714" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.0</text>
+<text x="769" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Humid air; flow per dryer vendor</text>
+<rect x="28" y="1132" width="984" height="17" rx="0" fill="#0d5db0" stroke="none" stroke-width="0" opacity="1"/>
+<text x="34" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S03</text>
+<text x="74" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Dried pomace</text>
+<text x="374" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Solid</text>
+<text x="454" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">43.5 kg</text>
+<text x="669" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">55</text>
+<text x="714" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.0</text>
+<text x="769" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">&lt;= 8 % moisture; T never > 70 C</text>
+<text x="34" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S04</text>
+<text x="74" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Ground pomace (0.5-1 mm)</text>
+<text x="374" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Solid</text>
+<text x="454" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">43.0 kg</text>
+<text x="669" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">30</text>
+<text x="714" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.0</text>
+<text x="769" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.4 kg fines to baghouse; N2 blanket</text>
+<rect x="28" y="1166" width="984" height="17" rx="0" fill="#0d5db0" stroke="none" stroke-width="0" opacity="1"/>
+<text x="34" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S05</text>
+<text x="74" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Citrate-phosphate buffer pH 4.8</text>
+<text x="374" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Liquid</text>
+<text x="454" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">301 L</text>
+<text x="669" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">25</text>
+<text x="714" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.0</text>
+<text x="769" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.1 M</text>
+<text x="34" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S06</text>
+<text x="74" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Enzyme cocktail (pectinase/cellulase/hemicel</text>
+<text x="374" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Powder</text>
+<text x="454" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.43 kg</text>
+<text x="669" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">25</text>
+<text x="714" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.0</text>
+<text x="769" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">1.0 % w/w of pomace</text>
+<rect x="28" y="1200" width="984" height="17" rx="0" fill="#0d5db0" stroke="none" stroke-width="0" opacity="1"/>
+<text x="34" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S07</text>
+<text x="74" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Hydrolysate slurry (cooled)</text>
+<text x="374" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Slurry</text>
+<text x="454" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">345 kg</text>
+<text x="669" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">40</text>
+<text x="714" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.0</text>
+<text x="769" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">3 h @ 48 C, 10 min @ 90 C, cooled to 40 C</text>
+<text x="34" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S08</text>
+<text x="74" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Ethanol 95 % v/v (from T-102)</text>
+<text x="374" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Liquid</text>
+<text x="454" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">844 L</text>
+<text x="669" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">25</text>
+<text x="714" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">1.5</text>
+<text x="769" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">FLAMMABLE; flash point ~13-17 C</text>
+<rect x="28" y="1234" width="984" height="17" rx="0" fill="#0d5db0" stroke="none" stroke-width="0" opacity="1"/>
+<text x="34" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S09</text>
+<text x="74" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Extraction slurry (70 % v/v EtOH)</text>
+<text x="374" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Slurry</text>
+<text x="454" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">1145 L + 43 kg solids</text>
+<text x="669" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">40</text>
+<text x="714" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">2.5</text>
+<text x="769" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Sonication loop 12 m3/h; FP ~ 21 C</text>
+<text x="34" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S10</text>
+<text x="74" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Marc (wet)</text>
+<text x="374" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Solid</text>
+<text x="454" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">77 kg</text>
+<text x="669" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">40</text>
+<text x="714" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.0</text>
+<text x="769" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">holds ~29 L EtOH</text>
+<rect x="1013" y="1080" width="954" height="18" rx="0" fill="#1e78d0" stroke="#ffffff" stroke-width="1.5" opacity="1"/>
+<text x="1019" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">ID</text>
+<text x="1059" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">Description</text>
+<text x="1349" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">Qty</text>
+<text x="1499" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">T</text>
+<text x="1539" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">P</text>
+<text x="1589" y="1093" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">Note</text>
+<rect x="1013" y="1098" width="954" height="17" rx="0" fill="#0d5db0" stroke="none" stroke-width="0" opacity="1"/>
+<text x="1019" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S11</text>
+<text x="1059" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Clarified extract</text>
+<text x="1349" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">1104 L</text>
+<text x="1499" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">40</text>
+<text x="1539" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.5</text>
+<text x="1589" y="1110.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">70 % v/v EtOH</text>
+<text x="1019" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S12</text>
+<text x="1059" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Evaporator concentrate</text>
+<text x="1349" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">74 L</text>
+<text x="1499" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">45</text>
+<text x="1539" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">-0.9</text>
+<text x="1589" y="1127.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">15x concentrated</text>
+<rect x="1013" y="1132" width="954" height="17" rx="0" fill="#0d5db0" stroke="none" stroke-width="0" opacity="1"/>
+<text x="1019" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S13</text>
+<text x="1059" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Evaporator condensate (EtOH-water)</text>
+<text x="1349" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">1030 L</text>
+<text x="1499" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">30</text>
+<text x="1539" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">-0.9</text>
+<text x="1589" y="1144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">to recovery column C-101</text>
+<text x="1019" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S14</text>
+<text x="1059" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Recovered ethanol 95 %</text>
+<text x="1349" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">801 L</text>
+<text x="1499" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">30</text>
+<text x="1539" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.2</text>
+<text x="1589" y="1161.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">recycle; make-up ~42 L/day</text>
+<rect x="1013" y="1166" width="954" height="17" rx="0" fill="#0d5db0" stroke="none" stroke-width="0" opacity="1"/>
+<text x="1019" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S15</text>
+<text x="1059" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Column bottoms (aqueous)</text>
+<text x="1349" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">balance</text>
+<text x="1499" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">99</text>
+<text x="1539" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.1</text>
+<text x="1589" y="1178.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">to waste after pH/COD check</text>
+<text x="1019" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S16</text>
+<text x="1059" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Resin load solution</text>
+<text x="1349" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">147 L</text>
+<text x="1499" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">25</text>
+<text x="1539" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">1.0</text>
+<text x="1589" y="1195.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">~30 % EtOH, pH 4.0 (A-11)</text>
+<rect x="1013" y="1200" width="954" height="17" rx="0" fill="#0d5db0" stroke="none" stroke-width="0" opacity="1"/>
+<text x="1019" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S17</text>
+<text x="1059" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Eluent F1/F2/F4 + wash (to recovery)</text>
+<text x="1349" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">1272 L</text>
+<text x="1499" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">25</text>
+<text x="1539" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.5</text>
+<text x="1589" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">30 / 60 / 95 % EtOH + water</text>
+<text x="1019" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S18</text>
+<text x="1059" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Eluent F3 (80 % EtOH, target stilbenes)</text>
+<text x="1349" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">318 L</text>
+<text x="1499" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">25</text>
+<text x="1539" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.5</text>
+<text x="1589" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">FLAMMABLE; pale yellow</text>
+<rect x="1013" y="1234" width="954" height="17" rx="0" fill="#0d5db0" stroke="none" stroke-width="0" opacity="1"/>
+<text x="1019" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S19</text>
+<text x="1059" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Thin-film concentrate</text>
+<text x="1349" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">~6 L</text>
+<text x="1499" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">40</text>
+<text x="1539" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">-0.95</text>
+<text x="1589" y="1246.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">residual EtOH limit before drying (SIF-12)</text>
+<text x="1019" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">S20</text>
+<text x="1059" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">Dry extract powder</text>
+<text x="1349" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.2-0.4 kg</text>
+<text x="1499" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">75</text>
+<text x="1539" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">0.0</text>
+<text x="1589" y="1263.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" text-anchor="start" font-weight="normal" fill="#ffffff">handbook 7.3; combustible dust</text>
+<text x="30" y="1290" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#c3d8f5">Ethanol inventory in battery limits (max): T-102 2.0 m3 + T-103 ~1.15 m3 + T-104 ~1.1 m3 + recovery/eluent holdup ≈ 5–6 m3 -> Zone 1/2, bunded flammable area (NFPA 30; IS/IEC 60079-10-1 area classification).</text>
+<text x="30" y="1306" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#ff8f84">Handbook inconsistencies resolved in this design: see docs/07_limitations_and_handbook_discrepancies.md (US-101 power, resin column size, spray-dryer size, column temperature).</text>
+<rect x="10" y="10" width="1980" height="1450" rx="0" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="1"/>
+<rect x="1480" y="1352" width="505" height="104" rx="0" fill="#0b4f9e" stroke="#ffffff" stroke-width="1.8" opacity="1"/>
+<line x1="1480" y1="1386" x2="1985" y2="1386" stroke="#ffffff"/>
+<line x1="1830" y1="1386" x2="1830" y2="1456" stroke="#ffffff"/>
+<text x="1488" y="1374.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#ffffff">RESVERATROL FROM GRAPE POMACE — 100 kg/day PILOT PLANT</text>
+<text x="1488" y="1406" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#ffffff">PFD-001  Overall Process Flow Diagram</text>
+<text x="1488" y="1422" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Grape pomace -> UEAE -> recovery -> resin -> dry extract (11 H</text>
+<text x="1488" y="1440" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="bold" fill="#ff8f84">Conceptual design for HAZOP — not for construction</text>
+<text x="1838" y="1406" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#ffffff">Dwg: RV-PFD-001</text>
+<text x="1838" y="1424" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#ffffff">Rev: A  (for HAZOP)</text>
+<text x="1838" y="1442" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#ffffff">Author: K. S. Malode</text>
+<rect x="25" y="1358" width="560" height="96" rx="0" fill="#0d5db0" stroke="#ffffff" stroke-width="1.2" opacity="1"/>
+<text x="33" y="1373" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">LEGEND</text>
+<polyline points="35,1390 75,1390" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+<text x="81" y="1393" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Process (aqueous / slurry)</text>
+<polyline points="310,1390 350,1390" fill="none" stroke="#ffa14a" stroke-width="2.4"/>
+<text x="356" y="1393" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Ethanol / ethanol–water (flammable)</text>
+<polyline points="35,1405 75,1405" fill="none" stroke="#ff8f84" stroke-width="2.0" stroke-dasharray="8 3"/>
+<text x="81" y="1408" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Steam / hot water</text>
+<polyline points="310,1405 350,1405" fill="none" stroke="#5ec8ff" stroke-width="2.0"/>
+<text x="356" y="1408" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Cooling / chilled water</text>
+<polyline points="35,1420 75,1420" fill="none" stroke="#6fe3a0" stroke-width="2.0" stroke-dasharray="10 3 2 3"/>
+<text x="81" y="1423" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Nitrogen</text>
+<polyline points="310,1420 350,1420" fill="none" stroke="#b4c3d4" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="356" y="1423" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Vent / relief</text>
+<polyline points="35,1435 75,1435" fill="none" stroke="#5ec8ff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="81" y="1438" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Instrument signal</text>
+<polyline points="310,1435 350,1435" fill="none" stroke="#e8b84a" stroke-width="2.8"/>
+<text x="356" y="1438" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#ffffff">Solids / powder</text>
+<rect x="600" y="1358" width="868" height="96" rx="0" fill="#0d5db0" stroke="#ffffff" stroke-width="1.2" opacity="1"/>
+<text x="608" y="1373" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#ffffff">NOTES</text>
+<text x="608" y="1388.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#ffffff">Batch = 1 per day. Node boundaries (dashed) = HAZOP study nodes N1–N11.</text>
+<text x="608" y="1399.5" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#ffffff">All ethanol-service equipment is in a bunded, Zone-1/2 classified area.</text>
+<text x="608" y="1411.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#ffffff">Streams S08-S19 contain flammable liquid; S20 is combustible dust.</text>
+<text x="608" y="1422.5" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#ffffff">SIF = safety instrumented function (see hazop workbook, sheet SIF_List).</text>
+<text x="608" y="1434.0" font-family="Arial, Helvetica, sans-serif" font-size="8.6" text-anchor="start" font-weight="normal" fill="#ffffff">Assumptions A-xx: docs/02_design_basis_and_assumptions.md</text></svg>
