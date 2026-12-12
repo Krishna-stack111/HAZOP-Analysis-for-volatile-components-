@@ -92,46 +92,69 @@ The process runs as one batch per day (100 kg wet pomace). The overall PFD above
 [P&ID-06](diagrams/pid/PID-06_pomace_drying_milling.png).
 
 ### Node N2 — Buffer preparation and enzymatic hydrolysis
+
 ![N2](docs/images/stages/PFD_N2.png)
-301 L citrate-phosphate buffer (pH 4.8) + powder + pectinase/cellulase/hemicellulase (1 % w/w): 3 h at 48 C, 10 min at 90 C to deactivate the enzymes, cool to 40 C. **Hazards:** steam jacket, enzyme dust (respiratory sensitiser), and the **temperature permissive** that stops hot slurry from reaching ethanol. Drawing: [P&ID-01](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.png).
+
+301 L citrate-phosphate buffer (pH 4.8) + powder + pectinase/cellulase/hemicellulase (1 % w/w): 3 h at 48 C, 10 min at 90 C to deactivate the enzymes, cool to 40 C. **Hazards:** steam jacket, enzyme dust (respiratory sensitiser), and the **temperature permissive** that stops hot slurry from reaching ethanol. Drawing: [P&ID-
+
+01](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.png).
 
 ### Node N3 — Ethanol storage and transfer
+
 ![N3](docs/images/stages/PFD_N3.png)
+
 2.0 m³ storage of 95 % ethanol; 844 L per batch metered into the 2.0 m³ extraction tank T-103 (N₂-padded) to reach 70 % v/v. **Hazards:** overfill, hose/flange leak, static, ignition sources, wrong solvent delivered.
 
 ### Node N4 — Ultrasonic recirculation loop
+
 ![N4](docs/images/stages/PFD_N4.png)
+
 12 m³/h through four 50 L flow cells (40 kHz, 30 kW), ≈ 143 min total for 25 min effective exposure per litre, held at 40 C by loop cooler E-101. **Hazards:** heat input, ignition sources in a flammable zone, no-flow with generators on, flammable headspace.
 
 ### Node N5 — Solid–liquid separation
+
 ![N5](docs/images/stages/PFD_N5.png)
+
 N₂-purged decanter (marc ≈ 77 kg wet, holds ≈ 29 L ethanol) → surge tank → filter press → 1.2 m³ clarified-extract tank. **Hazards:** aerosol/leaks of warm 70 % ethanol, rotating equipment, ethanol-wet marc.
 
 ### Node N6 — Vacuum evaporation
+
 ![N6](docs/images/stages/PFD_N6.png)
 Falling-film evaporator at 80–100 mbar(a), 45 C (hot-water heating ≤ 60 C), 15× concentration (1,104 L → 74 L). **Hazards:** air ingress into ethanol vapour, loss of condenser cooling, foaming.
 
 ### Node N7 — Ethanol recovery column
+
 ![N7](docs/images/stages/PFD_N7.png)
+
 Atmospheric packed column returns 95 % ethanol (≈ 1,600 L of pure ethanol/day handled, including resin eluents). **Hazards:** hot (78 C) flammable liquid, condenser cooling loss, flooding.
 
 ### Node N8 — Resin adsorption and elution
+
 ![N8](docs/images/stages/PFD_N8.png)
+
 AB-8 macroporous resin (2 × 106 L beds): load, wash, step-elute at 30/60/80/95 % ethanol; fraction F3 (80 %) carries the stilbenes. **Hazards:** pressurised flammable eluent, wrong eluent strength, fraction mis-routing.
 
 ### Node N9 — Thin-film evaporator
+
 ![N9](docs/images/stages/PFD_N9.png)
+
 F3 (318 L) → ≈ 6 L at 40 C, 50 mbar(a). **Hazards:** air ingress (near-pure ethanol vapour), rotor as ignition source, dry-running wipers.
 
 ### Node N10 — Spray drying and packing
+
 ![N10](docs/images/stages/PFD_N10.png)
+
 ≈ 6 L concentrate → 0.2–0.4 kg powder (inlet 150 C / outlet 75 C). **Hazards:** residual ethanol in the feed, dust explosion in cyclone/bag filter, bag-filter fire.
 
 ### Node N11 — Utilities and emergency shutdown
+
 ![N11](docs/images/stages/PFD_N11.png)
+
 Steam, cooling water, nitrogen, instrument air, vent header, closed drains, ESD. **Hazards:** common-cause failure of cooling water or nitrogen, fire protection for a polar solvent (alcohol-resistant foam).
 
-**Open the full-size drawings:** [`diagrams/pfd/`](diagrams/pfd) · printable set: [`diagrams/Resveratrol_PFD_PID_Set_Blueprint.pdf`](diagrams/Resveratrol_PFD_PID_Set_Blueprint.pdf)
+**Open the full-size drawings:
+
+** [`diagrams/pfd/`](diagrams/pfd) · printable set: [`diagrams/Resveratrol_PFD_PID_Set_Blueprint.pdf`](diagrams/Resveratrol_PFD_PID_Set_Blueprint.pdf)
 
 ---
 
@@ -168,33 +191,72 @@ Line colours: process (white), ethanol/flammable (orange), steam (red dashed), c
 
 | Sheet | Nodes | Drawing |
 |---|---|---|
-| P&ID-06 | N1 pomace drying and milling | [PNG](diagrams/pid/PID-06_pomace_drying_milling.png) · [SVG](diagrams/pid/PID-06_pomace_drying_milling.svg) |
-| P&ID-01 | N2 enzyme reactor · N3 ethanol storage/transfer | [PNG](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.png) · [SVG](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.svg) |
-| P&ID-02 | N4 ultrasonic loop · N5 separation | [PNG](diagrams/pid/PID-02_ultrasonic_loop_separation.png) · [SVG](diagrams/pid/PID-02_ultrasonic_loop_separation.svg) |
-| P&ID-03 | N6 evaporation · N7 ethanol recovery | [PNG](diagrams/pid/PID-03_evaporation_ethanol_recovery.png) · [SVG](diagrams/pid/PID-03_evaporation_ethanol_recovery.svg) |
-| P&ID-04 | N8 resin purification · N9 thin-film | [PNG](diagrams/pid/PID-04_resin_purification_TFE.png) · [SVG](diagrams/pid/PID-04_resin_purification_TFE.svg) |
-| P&ID-05 | N10 spray dryer | [PNG](diagrams/pid/PID-05_spray_dryer.png) · [SVG](diagrams/pid/PID-05_spray_dryer.svg) |
-| P&ID-07 | N11 utilities and ESD | [PNG](diagrams/pid/PID-07_utilities_ESD.png) · [SVG](diagrams/pid/PID-07_utilities_ESD.svg) |
+| P&ID-06 | N1 pomace drying and milling |
+
+[PNG](diagrams/pid/PID-06_pomace_drying_milling.png) ·
+
+
+
+[SVG](diagrams/pid/PID-06_pomace_drying_milling.svg) |
+
+| P&ID-01 | N2 enzyme reactor · N3 ethanol storage/transfer | 
+
+[PNG](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.png) ·
+
+[SVG](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.svg) |
+
+| P&ID-02 | N4 ultrasonic loop · N5 separation |
+
+[PNG](diagrams/pid/PID-02_ultrasonic_loop_separation.png) · [SVG](diagrams/pid/PID-02_ultrasonic_loop_separation.svg) |
+
+| P&ID-03 | N6 evaporation · N7 ethanol recovery | 
+
+[PNG](diagrams/pid/PID-03_evaporation_ethanol_recovery.png) ·
+
+[SVG](diagrams/pid/PID-03_evaporation_ethanol_recovery.svg) |
+
+| P&ID-04 | N8 resin purification · N9 thin-film |
+
+[PNG](diagrams/pid/PID-04_resin_purification_TFE.png) · 
+
+[SVG](diagrams/pid/PID-04_resin_purification_TFE.svg) |
+| P&ID-05 | N10 spray dryer | 
+
+[PNG](diagrams/pid/PID-05_spray_dryer.png) ·
+
+[SVG](diagrams/pid/PID-05_spray_dryer.svg) |
+| P&ID-07 | N11 utilities and ESD | 
+
+[PNG](diagrams/pid/PID-07_utilities_ESD.png) ·
+
+[SVG](diagrams/pid/PID-07_utilities_ESD.svg) |
 
 ### P&ID-02 — the ultrasonic loop (the most safety-critical sheet)
+
 ![P&ID-02](diagrams/pid/PID-02_ultrasonic_loop_separation.png)
 
 ### P&ID-03 — vacuum evaporation and ethanol recovery
+
 ![P&ID-03](diagrams/pid/PID-03_evaporation_ethanol_recovery.png)
 
 ### P&ID-01 — enzyme reactor and ethanol storage
+
 ![P&ID-01](diagrams/pid/PID-01_buffer_enzyme_ethanol_storage.png)
 
 ### P&ID-04 — resin purification and thin-film evaporator
+
 ![P&ID-04](diagrams/pid/PID-04_resin_purification_TFE.png)
 
 ### P&ID-05 — spray dryer and powder handling
+
 ![P&ID-05](diagrams/pid/PID-05_spray_dryer.png)
 
 ### P&ID-06 — pomace drying, milling
+
 ![P&ID-06](diagrams/pid/PID-06_pomace_drying_milling.png)
 
 ### P&ID-07 — utilities and emergency shutdown
+
 ![P&ID-07](diagrams/pid/PID-07_utilities_ESD.png)
 
 *Drawings are conceptual (Rev A, "for HAZOP"), not for construction.*
