@@ -341,8 +341,8 @@ Six ethanol release scenarios plus a vessel-headspace deflagration were screened
 
 **Conclusion:** thermal effects are bund-scale (and stay within ≈ 9 m even if the radiative fraction is doubled — sensitivity table in [`docs/05_consequence_study.md`](docs/05_consequence_study.md)). The risk to people is therefore *inside and around the bund*, and escalation to nearby equipment — which is why siting, ignition-source control, N₂ inerting and early detection dominate the recommendations.
 
-![Flash fire](figures/flash_fire_footprints.png)
-![Plot plan](figures/plot_plan_hazard_zones.png)
+![Flash fire](figure/flash_fire_footprints.png)
+![Plot plan](figure/plot_plan_hazard_zones.png)
 
 ![Consequence sheet](docs/images/excel/excel_11_Consequence.png)
 
