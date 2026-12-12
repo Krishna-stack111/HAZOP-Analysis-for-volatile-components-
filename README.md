@@ -295,7 +295,7 @@ The same matrices as live `COUNTIFS` on the workbook's `Risk_Matrix` sheet:
 
 ![Hazard categories](figure/hazard_categories.png)
 
-![Top risks](figures/top_risks.png)
+![Top risks](figure/top_risks.png)
 
 ---
 
