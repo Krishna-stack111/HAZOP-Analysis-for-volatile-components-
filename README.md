@@ -234,7 +234,7 @@ Line colours: process (white), ethanol/flammable (orange), steam (red dashed), c
 
 ## 5. HAZOP methodology
 
-![Workflow](figures/hazop_workflow.png)
+![Workflow](figure/hazop_workflow.png)
 
 1. **Define scope and design basis** (stage 3).
 2. **Divide into nodes** — a node is a section with a clear design intent (11 nodes, listed below).
